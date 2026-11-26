@@ -1,0 +1,5961 @@
+{
+ "matrix": {
+  "hand": {
+   "options": 7,
+   "entries": 14,
+   "m": {
+    "grad": {
+     "nodes": 7,
+     "closings": 2,
+     "solutions": 2
+    },
+    "k0_count": 160,
+    "grad_kurz": {
+     "nodes": 7,
+     "closings": 2,
+     "solutions": 2
+    },
+    "laenge": {
+     "nodes": 7,
+     "closings": 2,
+     "solutions": 2
+    },
+    "bruch": {
+     "nodes": 7,
+     "closings": 2,
+     "solutions": 2
+    }
+   },
+   "k1": {
+    "nodes": 26,
+    "empty": 3,
+    "solutions": 2,
+    "aborted": false,
+    "items": 30,
+    "options": 36,
+    "entries": 200
+   },
+   "k2": {
+    "nodes": 9,
+    "empty": 2,
+    "solutions": 2,
+    "aborted": false,
+    "items": 17,
+    "options": 14,
+    "entries": 38
+   },
+   "k2_item": {
+    "nodes": 9,
+    "empty": 2,
+    "solutions": 2,
+    "aborted": false,
+    "items": 17,
+    "options": 14,
+    "entries": 38
+   },
+   "k2_first": {
+    "nodes": 9,
+    "empty": 2,
+    "solutions": 2,
+    "aborted": false,
+    "items": 17,
+    "options": 14,
+    "entries": 38
+   },
+   "k2_slim": {
+    "nodes": 9,
+    "empty": 2,
+    "solutions": 2,
+    "aborted": false,
+    "items": 17,
+    "options": 14,
+    "entries": 38
+   },
+   "k0": {
+    "nodes": 396,
+    "empty": 0,
+    "solutions": 160,
+    "aborted": false,
+    "items": 20,
+    "options": 34,
+    "entries": 102
+   }
+  },
+  "m32": {
+   "options": 9,
+   "entries": 18,
+   "m": {
+    "grad": {
+     "nodes": 23,
+     "closings": 0,
+     "solutions": 6
+    },
+    "k0_count": 384,
+    "grad_kurz": {
+     "nodes": 23,
+     "closings": 0,
+     "solutions": 6
+    },
+    "laenge": {
+     "nodes": 29,
+     "closings": 0,
+     "solutions": 6
+    },
+    "bruch": {
+     "nodes": 23,
+     "closings": 0,
+     "solutions": 6
+    }
+   },
+   "k1": {
+    "nodes": 55,
+    "empty": 0,
+    "solutions": 6,
+    "aborted": false,
+    "items": 30,
+    "options": 36,
+    "entries": 216
+   },
+   "k2": {
+    "nodes": 25,
+    "empty": 0,
+    "solutions": 6,
+    "aborted": false,
+    "items": 18,
+    "options": 16,
+    "entries": 48
+   },
+   "k2_item": {
+    "nodes": 26,
+    "empty": 0,
+    "solutions": 6,
+    "aborted": false,
+    "items": 18,
+    "options": 16,
+    "entries": 48
+   },
+   "k2_first": {
+    "nodes": 25,
+    "empty": 0,
+    "solutions": 6,
+    "aborted": false,
+    "items": 18,
+    "options": 16,
+    "entries": 48
+   },
+   "k2_slim": {
+    "nodes": 25,
+    "empty": 0,
+    "solutions": 6,
+    "aborted": false,
+    "items": 18,
+    "options": 16,
+    "entries": 48
+   },
+   "k0": {
+    "nodes": 1122,
+    "empty": 0,
+    "solutions": 384,
+    "aborted": false,
+    "items": 21,
+    "options": 36,
+    "entries": 108
+   }
+  },
+  "m42": {
+   "options": 16,
+   "entries": 32,
+   "m": {
+    "grad": {
+     "nodes": 299,
+     "closings": 0,
+     "solutions": 90
+    },
+    "k0_count": 23040,
+    "grad_kurz": {
+     "nodes": 309,
+     "closings": 0,
+     "solutions": 90
+    },
+    "laenge": {
+     "nodes": 375,
+     "closings": 0,
+     "solutions": 90
+    },
+    "bruch": {
+     "nodes": 299,
+     "closings": 0,
+     "solutions": 90
+    }
+   },
+   "k1": {
+    "nodes": 628,
+    "empty": 0,
+    "solutions": 90,
+    "aborted": false,
+    "items": 48,
+    "options": 64,
+    "entries": 448
+   },
+   "k2": {
+    "nodes": 374,
+    "empty": 0,
+    "solutions": 90,
+    "aborted": false,
+    "items": 32,
+    "options": 36,
+    "entries": 144
+   },
+   "k2_item": {
+    "nodes": 380,
+    "empty": 0,
+    "solutions": 90,
+    "aborted": false,
+    "items": 32,
+    "options": 36,
+    "entries": 144
+   },
+   "k2_first": {
+    "nodes": 374,
+    "empty": 0,
+    "solutions": 90,
+    "aborted": false,
+    "items": 32,
+    "options": 36,
+    "entries": 144
+   },
+   "k2_slim": {
+    "nodes": 374,
+    "empty": 0,
+    "solutions": 90,
+    "aborted": false,
+    "items": 32,
+    "options": 36,
+    "entries": 144
+   },
+   "k0": {
+    "nodes": 64496,
+    "empty": 0,
+    "solutions": 23040,
+    "aborted": false,
+    "items": 32,
+    "options": 64,
+    "entries": 192
+   }
+  },
+  "m52": {
+   "options": 25,
+   "entries": 50,
+   "m": {
+    "grad": {
+     "nodes": 6149,
+     "closings": 0,
+     "solutions": 2040
+    },
+    "k0_count": 2088960,
+    "grad_kurz": {
+     "nodes": 6518,
+     "closings": 0,
+     "solutions": 2040
+    },
+    "laenge": {
+     "nodes": 7860,
+     "closings": 0,
+     "solutions": 2040
+    },
+    "bruch": {
+     "nodes": 6149,
+     "closings": 0,
+     "solutions": 2040
+    }
+   },
+   "k1": {
+    "nodes": 12404,
+    "empty": 0,
+    "solutions": 2040,
+    "aborted": false,
+    "items": 70,
+    "options": 100,
+    "entries": 800
+   },
+   "k2": {
+    "nodes": 9915,
+    "empty": 0,
+    "solutions": 2040,
+    "aborted": false,
+    "items": 50,
+    "options": 64,
+    "entries": 320
+   },
+   "k2_item": {
+    "nodes": 10633,
+    "empty": 0,
+    "solutions": 2040,
+    "aborted": false,
+    "items": 50,
+    "options": 64,
+    "entries": 320
+   },
+   "k2_first": {
+    "nodes": 9784,
+    "empty": 0,
+    "solutions": 2040,
+    "aborted": false,
+    "items": 50,
+    "options": 64,
+    "entries": 320
+   },
+   "k2_slim": {
+    "nodes": 9915,
+    "empty": 0,
+    "solutions": 2040,
+    "aborted": false,
+    "items": 50,
+    "options": 64,
+    "entries": 320
+   }
+  },
+  "m43": {
+   "options": 16,
+   "entries": 32,
+   "m": {
+    "grad": {
+     "nodes": 113,
+     "closings": 0,
+     "solutions": 24
+    },
+    "k0_count": 40310784,
+    "grad_kurz": {
+     "nodes": 113,
+     "closings": 0,
+     "solutions": 24
+    },
+    "laenge": {
+     "nodes": 185,
+     "closings": 0,
+     "solutions": 24
+    },
+    "bruch": {
+     "nodes": 113,
+     "closings": 0,
+     "solutions": 24
+    }
+   },
+   "k1": {
+    "nodes": 627,
+    "empty": 0,
+    "solutions": 24,
+    "aborted": false,
+    "items": 88,
+    "options": 144,
+    "entries": 1248
+   },
+   "k2": {
+    "nodes": 141,
+    "empty": 0,
+    "solutions": 24,
+    "aborted": false,
+    "items": 40,
+    "options": 36,
+    "entries": 120
+   },
+   "k2_item": {
+    "nodes": 163,
+    "empty": 0,
+    "solutions": 24,
+    "aborted": false,
+    "items": 40,
+    "options": 36,
+    "entries": 120
+   },
+   "k2_first": {
+    "nodes": 155,
+    "empty": 0,
+    "solutions": 24,
+    "aborted": false,
+    "items": 40,
+    "options": 36,
+    "entries": 120
+   },
+   "k2_slim": {
+    "nodes": 141,
+    "empty": 0,
+    "solutions": 24,
+    "aborted": false,
+    "items": 40,
+    "options": 36,
+    "entries": 120
+   }
+  },
+  "m53": {
+   "options": 25,
+   "entries": 50,
+   "m": {
+    "grad": {
+     "nodes": 6938,
+     "closings": 0,
+     "solutions": 2040
+    },
+    "k0_count": 123350999040,
+    "grad_kurz": {
+     "nodes": 7189,
+     "closings": 0,
+     "solutions": 2040
+    },
+    "laenge": {
+     "nodes": 12095,
+     "closings": 0,
+     "solutions": 2040
+    },
+    "bruch": {
+     "nodes": 7035,
+     "closings": 0,
+     "solutions": 2040
+    }
+   },
+   "k1": {
+    "nodes": 30621,
+    "empty": 0,
+    "solutions": 2040,
+    "aborted": false,
+    "items": 130,
+    "options": 225,
+    "entries": 2250
+   },
+   "k2": {
+    "nodes": 14729,
+    "empty": 0,
+    "solutions": 2040,
+    "aborted": false,
+    "items": 80,
+    "options": 81,
+    "entries": 414
+   },
+   "k2_item": {
+    "nodes": 15774,
+    "empty": 0,
+    "solutions": 2040,
+    "aborted": false,
+    "items": 80,
+    "options": 81,
+    "entries": 414
+   },
+   "k2_first": {
+    "nodes": 15432,
+    "empty": 0,
+    "solutions": 2040,
+    "aborted": false,
+    "items": 80,
+    "options": 81,
+    "entries": 414
+   },
+   "k2_slim": {
+    "nodes": 14750,
+    "empty": 0,
+    "solutions": 2040,
+    "aborted": false,
+    "items": 70,
+    "options": 81,
+    "entries": 378
+   }
+  },
+  "m62": {
+   "options": 36,
+   "entries": 72,
+   "m": {
+    "grad": {
+     "nodes": 198657,
+     "closings": 0,
+     "solutions": 67950
+    },
+    "k0_count": 278323200,
+    "grad_kurz": {
+     "nodes": 206090,
+     "closings": 0,
+     "solutions": 67950
+    },
+    "laenge": {
+     "nodes": 247901,
+     "closings": 0,
+     "solutions": 67950
+    },
+    "bruch": {
+     "nodes": 198024,
+     "closings": 0,
+     "solutions": 67950
+    }
+   },
+   "k1": {
+    "nodes": 378058,
+    "empty": 0,
+    "solutions": 67950,
+    "aborted": false,
+    "items": 96,
+    "options": 144,
+    "entries": 1296
+   },
+   "k2": {
+    "nodes": 326384,
+    "empty": 0,
+    "solutions": 67950,
+    "aborted": false,
+    "items": 72,
+    "options": 100,
+    "entries": 600
+   },
+   "k2_item": {
+    "nodes": 370902,
+    "empty": 0,
+    "solutions": 67950,
+    "aborted": false,
+    "items": 72,
+    "options": 100,
+    "entries": 600
+   },
+   "k2_first": {
+    "nodes": 326516,
+    "empty": 0,
+    "solutions": 67950,
+    "aborted": false,
+    "items": 72,
+    "options": 100,
+    "entries": 600
+   },
+   "k2_slim": {
+    "nodes": 326384,
+    "empty": 0,
+    "solutions": 67950,
+    "aborted": false,
+    "items": 72,
+    "options": 100,
+    "entries": 600
+   }
+  }
+ },
+ "dienst": {
+  "d44": [
+   {
+    "seed": 1,
+    "options": 15,
+    "entries": 30,
+    "m": {
+     "grad": {
+      "nodes": 150,
+      "closings": 0,
+      "solutions": 45
+     },
+     "k0_count": 11520,
+     "grad_kurz": {
+      "nodes": 155,
+      "closings": 0,
+      "solutions": 45
+     },
+     "laenge": {
+      "nodes": 194,
+      "closings": 0,
+      "solutions": 45
+     },
+     "bruch": {
+      "nodes": 150,
+      "closings": 0,
+      "solutions": 45
+     }
+    },
+    "k1": {
+     "nodes": 311,
+     "empty": 0,
+     "solutions": 45,
+     "aborted": false,
+     "items": 46,
+     "options": 60,
+     "entries": 408
+    },
+    "k2": {
+     "nodes": 196,
+     "empty": 0,
+     "solutions": 45,
+     "aborted": false,
+     "items": 30,
+     "options": 33,
+     "entries": 130
+    },
+    "k2_item": {
+     "nodes": 185,
+     "empty": 0,
+     "solutions": 45,
+     "aborted": false,
+     "items": 30,
+     "options": 33,
+     "entries": 130
+    },
+    "k2_first": {
+     "nodes": 213,
+     "empty": 0,
+     "solutions": 45,
+     "aborted": false,
+     "items": 30,
+     "options": 33,
+     "entries": 130
+    },
+    "k2_slim": {
+     "nodes": 196,
+     "empty": 0,
+     "solutions": 45,
+     "aborted": false,
+     "items": 30,
+     "options": 33,
+     "entries": 130
+    },
+    "k0": {
+     "nodes": 32382,
+     "empty": 0,
+     "solutions": 11520,
+     "aborted": false,
+     "items": 31,
+     "options": 60,
+     "entries": 180
+    }
+   },
+   {
+    "seed": 2,
+    "options": 16,
+    "entries": 32,
+    "m": {
+     "grad": {
+      "nodes": 299,
+      "closings": 0,
+      "solutions": 90
+     },
+     "k0_count": 23040,
+     "grad_kurz": {
+      "nodes": 309,
+      "closings": 0,
+      "solutions": 90
+     },
+     "laenge": {
+      "nodes": 375,
+      "closings": 0,
+      "solutions": 90
+     },
+     "bruch": {
+      "nodes": 299,
+      "closings": 0,
+      "solutions": 90
+     }
+    },
+    "k1": {
+     "nodes": 628,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 48,
+     "options": 64,
+     "entries": 448
+    },
+    "k2": {
+     "nodes": 374,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k2_item": {
+     "nodes": 380,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k2_first": {
+     "nodes": 374,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k2_slim": {
+     "nodes": 374,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k0": {
+     "nodes": 64496,
+     "empty": 0,
+     "solutions": 23040,
+     "aborted": false,
+     "items": 32,
+     "options": 64,
+     "entries": 192
+    }
+   },
+   {
+    "seed": 3,
+    "options": 14,
+    "entries": 28,
+    "m": {
+     "grad": {
+      "nodes": 91,
+      "closings": 0,
+      "solutions": 25
+     },
+     "k0_count": 6400,
+     "grad_kurz": {
+      "nodes": 102,
+      "closings": 0,
+      "solutions": 25
+     },
+     "laenge": {
+      "nodes": 116,
+      "closings": 0,
+      "solutions": 25
+     },
+     "bruch": {
+      "nodes": 91,
+      "closings": 0,
+      "solutions": 25
+     }
+    },
+    "k1": {
+     "nodes": 227,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 44,
+     "options": 56,
+     "entries": 368
+    },
+    "k2": {
+     "nodes": 101,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 28,
+     "options": 30,
+     "entries": 116
+    },
+    "k2_item": {
+     "nodes": 100,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 28,
+     "options": 30,
+     "entries": 116
+    },
+    "k2_first": {
+     "nodes": 105,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 28,
+     "options": 30,
+     "entries": 116
+    },
+    "k2_slim": {
+     "nodes": 101,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 28,
+     "options": 30,
+     "entries": 116
+    },
+    "k0": {
+     "nodes": 18510,
+     "empty": 0,
+     "solutions": 6400,
+     "aborted": false,
+     "items": 30,
+     "options": 56,
+     "entries": 168
+    }
+   },
+   {
+    "seed": 4,
+    "options": 12,
+    "entries": 24,
+    "m": {
+     "grad": {
+      "nodes": 29,
+      "closings": 0,
+      "solutions": 7
+     },
+     "k0_count": 1792,
+     "grad_kurz": {
+      "nodes": 28,
+      "closings": 0,
+      "solutions": 7
+     },
+     "laenge": {
+      "nodes": 31,
+      "closings": 0,
+      "solutions": 7
+     },
+     "bruch": {
+      "nodes": 29,
+      "closings": 0,
+      "solutions": 7
+     }
+    },
+    "k1": {
+     "nodes": 76,
+     "empty": 0,
+     "solutions": 7,
+     "aborted": false,
+     "items": 40,
+     "options": 48,
+     "entries": 292
+    },
+    "k2": {
+     "nodes": 36,
+     "empty": 0,
+     "solutions": 7,
+     "aborted": false,
+     "items": 24,
+     "options": 21,
+     "entries": 64
+    },
+    "k2_item": {
+     "nodes": 32,
+     "empty": 0,
+     "solutions": 7,
+     "aborted": false,
+     "items": 24,
+     "options": 21,
+     "entries": 64
+    },
+    "k2_first": {
+     "nodes": 37,
+     "empty": 0,
+     "solutions": 7,
+     "aborted": false,
+     "items": 24,
+     "options": 21,
+     "entries": 64
+    },
+    "k2_slim": {
+     "nodes": 36,
+     "empty": 0,
+     "solutions": 7,
+     "aborted": false,
+     "items": 24,
+     "options": 21,
+     "entries": 64
+    },
+    "k0": {
+     "nodes": 5292,
+     "empty": 0,
+     "solutions": 1792,
+     "aborted": false,
+     "items": 28,
+     "options": 48,
+     "entries": 144
+    }
+   },
+   {
+    "seed": 5,
+    "options": 16,
+    "entries": 32,
+    "m": {
+     "grad": {
+      "nodes": 299,
+      "closings": 0,
+      "solutions": 90
+     },
+     "k0_count": 23040,
+     "grad_kurz": {
+      "nodes": 309,
+      "closings": 0,
+      "solutions": 90
+     },
+     "laenge": {
+      "nodes": 375,
+      "closings": 0,
+      "solutions": 90
+     },
+     "bruch": {
+      "nodes": 299,
+      "closings": 0,
+      "solutions": 90
+     }
+    },
+    "k1": {
+     "nodes": 628,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 48,
+     "options": 64,
+     "entries": 448
+    },
+    "k2": {
+     "nodes": 374,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k2_item": {
+     "nodes": 380,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k2_first": {
+     "nodes": 374,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k2_slim": {
+     "nodes": 374,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k0": {
+     "nodes": 64496,
+     "empty": 0,
+     "solutions": 23040,
+     "aborted": false,
+     "items": 32,
+     "options": 64,
+     "entries": 192
+    }
+   },
+   {
+    "seed": 6,
+    "options": 13,
+    "entries": 26,
+    "m": {
+     "grad": {
+      "nodes": 37,
+      "closings": 0,
+      "solutions": 10
+     },
+     "k0_count": 2560,
+     "grad_kurz": {
+      "nodes": 42,
+      "closings": 0,
+      "solutions": 10
+     },
+     "laenge": {
+      "nodes": 45,
+      "closings": 0,
+      "solutions": 10
+     },
+     "bruch": {
+      "nodes": 37,
+      "closings": 0,
+      "solutions": 10
+     }
+    },
+    "k1": {
+     "nodes": 76,
+     "empty": 0,
+     "solutions": 10,
+     "aborted": false,
+     "items": 42,
+     "options": 52,
+     "entries": 332
+    },
+    "k2": {
+     "nodes": 42,
+     "empty": 0,
+     "solutions": 10,
+     "aborted": false,
+     "items": 26,
+     "options": 25,
+     "entries": 87
+    },
+    "k2_item": {
+     "nodes": 42,
+     "empty": 0,
+     "solutions": 10,
+     "aborted": false,
+     "items": 26,
+     "options": 25,
+     "entries": 87
+    },
+    "k2_first": {
+     "nodes": 43,
+     "empty": 0,
+     "solutions": 10,
+     "aborted": false,
+     "items": 26,
+     "options": 25,
+     "entries": 87
+    },
+    "k2_slim": {
+     "nodes": 42,
+     "empty": 0,
+     "solutions": 10,
+     "aborted": false,
+     "items": 26,
+     "options": 25,
+     "entries": 87
+    },
+    "k0": {
+     "nodes": 7308,
+     "empty": 0,
+     "solutions": 2560,
+     "aborted": false,
+     "items": 29,
+     "options": 52,
+     "entries": 156
+    }
+   },
+   {
+    "seed": 7,
+    "options": 14,
+    "entries": 28,
+    "m": {
+     "grad": {
+      "nodes": 96,
+      "closings": 0,
+      "solutions": 25
+     },
+     "k0_count": 6400,
+     "grad_kurz": {
+      "nodes": 98,
+      "closings": 0,
+      "solutions": 25
+     },
+     "laenge": {
+      "nodes": 106,
+      "closings": 0,
+      "solutions": 25
+     },
+     "bruch": {
+      "nodes": 96,
+      "closings": 0,
+      "solutions": 25
+     }
+    },
+    "k1": {
+     "nodes": 249,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 44,
+     "options": 56,
+     "entries": 368
+    },
+    "k2": {
+     "nodes": 111,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 28,
+     "options": 29,
+     "entries": 106
+    },
+    "k2_item": {
+     "nodes": 113,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 28,
+     "options": 29,
+     "entries": 106
+    },
+    "k2_first": {
+     "nodes": 121,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 28,
+     "options": 29,
+     "entries": 106
+    },
+    "k2_slim": {
+     "nodes": 111,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 28,
+     "options": 29,
+     "entries": 106
+    },
+    "k0": {
+     "nodes": 18382,
+     "empty": 0,
+     "solutions": 6400,
+     "aborted": false,
+     "items": 30,
+     "options": 56,
+     "entries": 168
+    }
+   },
+   {
+    "seed": 8,
+    "options": 16,
+    "entries": 32,
+    "m": {
+     "grad": {
+      "nodes": 299,
+      "closings": 0,
+      "solutions": 90
+     },
+     "k0_count": 23040,
+     "grad_kurz": {
+      "nodes": 309,
+      "closings": 0,
+      "solutions": 90
+     },
+     "laenge": {
+      "nodes": 375,
+      "closings": 0,
+      "solutions": 90
+     },
+     "bruch": {
+      "nodes": 299,
+      "closings": 0,
+      "solutions": 90
+     }
+    },
+    "k1": {
+     "nodes": 628,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 48,
+     "options": 64,
+     "entries": 448
+    },
+    "k2": {
+     "nodes": 374,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k2_item": {
+     "nodes": 380,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k2_first": {
+     "nodes": 374,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k2_slim": {
+     "nodes": 374,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k0": {
+     "nodes": 64496,
+     "empty": 0,
+     "solutions": 23040,
+     "aborted": false,
+     "items": 32,
+     "options": 64,
+     "entries": 192
+    }
+   },
+   {
+    "seed": 9,
+    "options": 14,
+    "entries": 28,
+    "m": {
+     "grad": {
+      "nodes": 93,
+      "closings": 0,
+      "solutions": 25
+     },
+     "k0_count": 6400,
+     "grad_kurz": {
+      "nodes": 102,
+      "closings": 0,
+      "solutions": 25
+     },
+     "laenge": {
+      "nodes": 116,
+      "closings": 0,
+      "solutions": 25
+     },
+     "bruch": {
+      "nodes": 93,
+      "closings": 0,
+      "solutions": 25
+     }
+    },
+    "k1": {
+     "nodes": 249,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 44,
+     "options": 56,
+     "entries": 368
+    },
+    "k2": {
+     "nodes": 115,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 28,
+     "options": 29,
+     "entries": 107
+    },
+    "k2_item": {
+     "nodes": 119,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 28,
+     "options": 29,
+     "entries": 107
+    },
+    "k2_first": {
+     "nodes": 121,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 28,
+     "options": 29,
+     "entries": 107
+    },
+    "k2_slim": {
+     "nodes": 115,
+     "empty": 0,
+     "solutions": 25,
+     "aborted": false,
+     "items": 28,
+     "options": 29,
+     "entries": 107
+    },
+    "k0": {
+     "nodes": 18510,
+     "empty": 0,
+     "solutions": 6400,
+     "aborted": false,
+     "items": 30,
+     "options": 56,
+     "entries": 168
+    }
+   },
+   {
+    "seed": 10,
+    "options": 16,
+    "entries": 32,
+    "m": {
+     "grad": {
+      "nodes": 299,
+      "closings": 0,
+      "solutions": 90
+     },
+     "k0_count": 23040,
+     "grad_kurz": {
+      "nodes": 309,
+      "closings": 0,
+      "solutions": 90
+     },
+     "laenge": {
+      "nodes": 375,
+      "closings": 0,
+      "solutions": 90
+     },
+     "bruch": {
+      "nodes": 299,
+      "closings": 0,
+      "solutions": 90
+     }
+    },
+    "k1": {
+     "nodes": 628,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 48,
+     "options": 64,
+     "entries": 448
+    },
+    "k2": {
+     "nodes": 374,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k2_item": {
+     "nodes": 380,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k2_first": {
+     "nodes": 374,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k2_slim": {
+     "nodes": 374,
+     "empty": 0,
+     "solutions": 90,
+     "aborted": false,
+     "items": 32,
+     "options": 36,
+     "entries": 144
+    },
+    "k0": {
+     "nodes": 64496,
+     "empty": 0,
+     "solutions": 23040,
+     "aborted": false,
+     "items": 32,
+     "options": 64,
+     "entries": 192
+    }
+   }
+  ],
+  "d45": [
+   {
+    "seed": 1,
+    "options": 18,
+    "entries": 36,
+    "m": {
+     "grad": {
+      "nodes": 799,
+      "closings": 551,
+      "solutions": 357
+     },
+     "k0_count": 133249536,
+     "grad_kurz": {
+      "nodes": 844,
+      "closings": 578,
+      "solutions": 357
+     },
+     "laenge": {
+      "nodes": 1761,
+      "closings": 744,
+      "solutions": 357
+     },
+     "bruch": {
+      "nodes": 818,
+      "closings": 1071,
+      "solutions": 357
+     }
+    },
+    "k1": {
+     "nodes": 6304,
+     "empty": 949,
+     "solutions": 357,
+     "aborted": false,
+     "items": 99,
+     "options": 167,
+     "entries": 1433
+    },
+    "k2": {
+     "nodes": 2236,
+     "empty": 588,
+     "solutions": 357,
+     "aborted": false,
+     "items": 60,
+     "options": 62,
+     "entries": 275
+    },
+    "k2_item": {
+     "nodes": 2438,
+     "empty": 588,
+     "solutions": 357,
+     "aborted": false,
+     "items": 60,
+     "options": 62,
+     "entries": 275
+    },
+    "k2_first": {
+     "nodes": 2603,
+     "empty": 683,
+     "solutions": 357,
+     "aborted": false,
+     "items": 60,
+     "options": 62,
+     "entries": 275
+    },
+    "k2_slim": {
+     "nodes": 2236,
+     "empty": 588,
+     "solutions": 357,
+     "aborted": false,
+     "items": 55,
+     "options": 62,
+     "entries": 255
+    },
+    "k0": {
+     "nodes": 3000000,
+     "empty": 0,
+     "solutions": 1775685,
+     "aborted": true,
+     "items": 45,
+     "options": 162,
+     "entries": 486
+    }
+   },
+   {
+    "seed": 2,
+    "options": 18,
+    "entries": 36,
+    "m": {
+     "grad": {
+      "nodes": 793,
+      "closings": 546,
+      "solutions": 357
+     },
+     "k0_count": 133249536,
+     "grad_kurz": {
+      "nodes": 844,
+      "closings": 578,
+      "solutions": 357
+     },
+     "laenge": {
+      "nodes": 1598,
+      "closings": 701,
+      "solutions": 357
+     },
+     "bruch": {
+      "nodes": 800,
+      "closings": 1071,
+      "solutions": 357
+     }
+    },
+    "k1": {
+     "nodes": 7089,
+     "empty": 707,
+     "solutions": 357,
+     "aborted": false,
+     "items": 99,
+     "options": 167,
+     "entries": 1433
+    },
+    "k2": {
+     "nodes": 2370,
+     "empty": 581,
+     "solutions": 357,
+     "aborted": false,
+     "items": 60,
+     "options": 60,
+     "entries": 249
+    },
+    "k2_item": {
+     "nodes": 2759,
+     "empty": 617,
+     "solutions": 357,
+     "aborted": false,
+     "items": 60,
+     "options": 60,
+     "entries": 249
+    },
+    "k2_first": {
+     "nodes": 2437,
+     "empty": 604,
+     "solutions": 357,
+     "aborted": false,
+     "items": 60,
+     "options": 60,
+     "entries": 249
+    },
+    "k2_slim": {
+     "nodes": 2370,
+     "empty": 581,
+     "solutions": 357,
+     "aborted": false,
+     "items": 55,
+     "options": 60,
+     "entries": 235
+    },
+    "k0": {
+     "nodes": 3000000,
+     "empty": 0,
+     "solutions": 1724623,
+     "aborted": true,
+     "items": 45,
+     "options": 162,
+     "entries": 486
+    }
+   },
+   {
+    "seed": 3,
+    "options": 19,
+    "entries": 38,
+    "m": {
+     "grad": {
+      "nodes": 1677,
+      "closings": 1188,
+      "solutions": 816
+     },
+     "k0_count": 304570368,
+     "grad_kurz": {
+      "nodes": 1749,
+      "closings": 1188,
+      "solutions": 816
+     },
+     "laenge": {
+      "nodes": 3691,
+      "closings": 1627,
+      "solutions": 816
+     },
+     "bruch": {
+      "nodes": 1706,
+      "closings": 2448,
+      "solutions": 816
+     }
+    },
+    "k1": {
+     "nodes": 11082,
+     "empty": 1507,
+     "solutions": 816,
+     "aborted": false,
+     "items": 103,
+     "options": 176,
+     "entries": 1559
+    },
+    "k2": {
+     "nodes": 5439,
+     "empty": 1300,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 69,
+     "entries": 325
+    },
+    "k2_item": {
+     "nodes": 5853,
+     "empty": 1280,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 69,
+     "entries": 325
+    },
+    "k2_first": {
+     "nodes": 5873,
+     "empty": 1462,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 69,
+     "entries": 325
+    },
+    "k2_slim": {
+     "nodes": 5442,
+     "empty": 1300,
+     "solutions": 816,
+     "aborted": false,
+     "items": 59,
+     "options": 69,
+     "entries": 299
+    },
+    "k0": {
+     "nodes": 3000000,
+     "empty": 0,
+     "solutions": 1850980,
+     "aborted": true,
+     "items": 46,
+     "options": 171,
+     "entries": 513
+    }
+   },
+   {
+    "seed": 4,
+    "options": 18,
+    "entries": 36,
+    "m": {
+     "grad": {
+      "nodes": 801,
+      "closings": 552,
+      "solutions": 357
+     },
+     "k0_count": 133249536,
+     "grad_kurz": {
+      "nodes": 844,
+      "closings": 578,
+      "solutions": 357
+     },
+     "laenge": {
+      "nodes": 1524,
+      "closings": 704,
+      "solutions": 357
+     },
+     "bruch": {
+      "nodes": 831,
+      "closings": 1071,
+      "solutions": 357
+     }
+    },
+    "k1": {
+     "nodes": 8804,
+     "empty": 842,
+     "solutions": 357,
+     "aborted": false,
+     "items": 99,
+     "options": 167,
+     "entries": 1433
+    },
+    "k2": {
+     "nodes": 2497,
+     "empty": 601,
+     "solutions": 357,
+     "aborted": false,
+     "items": 60,
+     "options": 61,
+     "entries": 264
+    },
+    "k2_item": {
+     "nodes": 2695,
+     "empty": 601,
+     "solutions": 357,
+     "aborted": false,
+     "items": 60,
+     "options": 61,
+     "entries": 264
+    },
+    "k2_first": {
+     "nodes": 2811,
+     "empty": 674,
+     "solutions": 357,
+     "aborted": false,
+     "items": 60,
+     "options": 61,
+     "entries": 264
+    },
+    "k2_slim": {
+     "nodes": 2497,
+     "empty": 601,
+     "solutions": 357,
+     "aborted": false,
+     "items": 55,
+     "options": 61,
+     "entries": 248
+    },
+    "k0": {
+     "nodes": 3000000,
+     "empty": 0,
+     "solutions": 1726482,
+     "aborted": true,
+     "items": 45,
+     "options": 162,
+     "entries": 486
+    }
+   },
+   {
+    "seed": 5,
+    "options": 18,
+    "entries": 36,
+    "m": {
+     "grad": {
+      "nodes": 797,
+      "closings": 550,
+      "solutions": 357
+     },
+     "k0_count": 133249536,
+     "grad_kurz": {
+      "nodes": 844,
+      "closings": 578,
+      "solutions": 357
+     },
+     "laenge": {
+      "nodes": 1524,
+      "closings": 704,
+      "solutions": 357
+     },
+     "bruch": {
+      "nodes": 819,
+      "closings": 1071,
+      "solutions": 357
+     }
+    },
+    "k1": {
+     "nodes": 4639,
+     "empty": 660,
+     "solutions": 357,
+     "aborted": false,
+     "items": 99,
+     "options": 167,
+     "entries": 1433
+    },
+    "k2": {
+     "nodes": 1855,
+     "empty": 569,
+     "solutions": 357,
+     "aborted": false,
+     "items": 60,
+     "options": 65,
+     "entries": 307
+    },
+    "k2_item": {
+     "nodes": 1925,
+     "empty": 586,
+     "solutions": 357,
+     "aborted": false,
+     "items": 60,
+     "options": 65,
+     "entries": 307
+    },
+    "k2_first": {
+     "nodes": 1875,
+     "empty": 570,
+     "solutions": 357,
+     "aborted": false,
+     "items": 60,
+     "options": 65,
+     "entries": 307
+    },
+    "k2_slim": {
+     "nodes": 1855,
+     "empty": 569,
+     "solutions": 357,
+     "aborted": false,
+     "items": 55,
+     "options": 65,
+     "entries": 283
+    },
+    "k0": {
+     "nodes": 3000000,
+     "empty": 0,
+     "solutions": 1798974,
+     "aborted": true,
+     "items": 45,
+     "options": 162,
+     "entries": 486
+    }
+   },
+   {
+    "seed": 6,
+    "options": 19,
+    "entries": 38,
+    "m": {
+     "grad": {
+      "nodes": 1677,
+      "closings": 1188,
+      "solutions": 816
+     },
+     "k0_count": 304570368,
+     "grad_kurz": {
+      "nodes": 1749,
+      "closings": 1188,
+      "solutions": 816
+     },
+     "laenge": {
+      "nodes": 3691,
+      "closings": 1627,
+      "solutions": 816
+     },
+     "bruch": {
+      "nodes": 1703,
+      "closings": 2448,
+      "solutions": 816
+     }
+    },
+    "k1": {
+     "nodes": 13901,
+     "empty": 1788,
+     "solutions": 816,
+     "aborted": false,
+     "items": 103,
+     "options": 176,
+     "entries": 1559
+    },
+    "k2": {
+     "nodes": 5461,
+     "empty": 1403,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 68,
+     "entries": 311
+    },
+    "k2_item": {
+     "nodes": 6327,
+     "empty": 1512,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 68,
+     "entries": 311
+    },
+    "k2_first": {
+     "nodes": 5728,
+     "empty": 1505,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 68,
+     "entries": 311
+    },
+    "k2_slim": {
+     "nodes": 5461,
+     "empty": 1403,
+     "solutions": 816,
+     "aborted": false,
+     "items": 59,
+     "options": 68,
+     "entries": 289
+    },
+    "k0": {
+     "nodes": 3000000,
+     "empty": 0,
+     "solutions": 1850980,
+     "aborted": true,
+     "items": 46,
+     "options": 171,
+     "entries": 513
+    }
+   },
+   {
+    "seed": 7,
+    "options": 19,
+    "entries": 38,
+    "m": {
+     "grad": {
+      "nodes": 1677,
+      "closings": 1188,
+      "solutions": 816
+     },
+     "k0_count": 304570368,
+     "grad_kurz": {
+      "nodes": 1749,
+      "closings": 1188,
+      "solutions": 816
+     },
+     "laenge": {
+      "nodes": 3691,
+      "closings": 1627,
+      "solutions": 816
+     },
+     "bruch": {
+      "nodes": 1691,
+      "closings": 2448,
+      "solutions": 816
+     }
+    },
+    "k1": {
+     "nodes": 12094,
+     "empty": 1598,
+     "solutions": 816,
+     "aborted": false,
+     "items": 103,
+     "options": 176,
+     "entries": 1559
+    },
+    "k2": {
+     "nodes": 5226,
+     "empty": 1217,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 70,
+     "entries": 337
+    },
+    "k2_item": {
+     "nodes": 5542,
+     "empty": 1220,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 70,
+     "entries": 337
+    },
+    "k2_first": {
+     "nodes": 5453,
+     "empty": 1280,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 70,
+     "entries": 337
+    },
+    "k2_slim": {
+     "nodes": 5229,
+     "empty": 1217,
+     "solutions": 816,
+     "aborted": false,
+     "items": 59,
+     "options": 70,
+     "entries": 309
+    },
+    "k0": {
+     "nodes": 3000000,
+     "empty": 0,
+     "solutions": 1850980,
+     "aborted": true,
+     "items": 46,
+     "options": 171,
+     "entries": 513
+    }
+   },
+   {
+    "seed": 8,
+    "options": 19,
+    "entries": 38,
+    "m": {
+     "grad": {
+      "nodes": 1677,
+      "closings": 1188,
+      "solutions": 816
+     },
+     "k0_count": 304570368,
+     "grad_kurz": {
+      "nodes": 1749,
+      "closings": 1188,
+      "solutions": 816
+     },
+     "laenge": {
+      "nodes": 3691,
+      "closings": 1627,
+      "solutions": 816
+     },
+     "bruch": {
+      "nodes": 1706,
+      "closings": 2448,
+      "solutions": 816
+     }
+    },
+    "k1": {
+     "nodes": 11202,
+     "empty": 1502,
+     "solutions": 816,
+     "aborted": false,
+     "items": 103,
+     "options": 176,
+     "entries": 1559
+    },
+    "k2": {
+     "nodes": 5209,
+     "empty": 1246,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 70,
+     "entries": 337
+    },
+    "k2_item": {
+     "nodes": 6163,
+     "empty": 1255,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 70,
+     "entries": 337
+    },
+    "k2_first": {
+     "nodes": 5621,
+     "empty": 1345,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 70,
+     "entries": 337
+    },
+    "k2_slim": {
+     "nodes": 5212,
+     "empty": 1246,
+     "solutions": 816,
+     "aborted": false,
+     "items": 59,
+     "options": 70,
+     "entries": 309
+    },
+    "k0": {
+     "nodes": 3000000,
+     "empty": 0,
+     "solutions": 1850980,
+     "aborted": true,
+     "items": 46,
+     "options": 171,
+     "entries": 513
+    }
+   },
+   {
+    "seed": 9,
+    "options": 16,
+    "entries": 32,
+    "m": {
+     "grad": {
+      "nodes": 135,
+      "closings": 94,
+      "solutions": 56
+     },
+     "k0_count": 20901888,
+     "grad_kurz": {
+      "nodes": 133,
+      "closings": 91,
+      "solutions": 56
+     },
+     "laenge": {
+      "nodes": 258,
+      "closings": 113,
+      "solutions": 56
+     },
+     "bruch": {
+      "nodes": 143,
+      "closings": 168,
+      "solutions": 56
+     }
+    },
+    "k1": {
+     "nodes": 1320,
+     "empty": 95,
+     "solutions": 56,
+     "aborted": false,
+     "items": 91,
+     "options": 149,
+     "entries": 1193
+    },
+    "k2": {
+     "nodes": 473,
+     "empty": 109,
+     "solutions": 56,
+     "aborted": false,
+     "items": 49,
+     "options": 49,
+     "entries": 196
+    },
+    "k2_item": {
+     "nodes": 480,
+     "empty": 116,
+     "solutions": 56,
+     "aborted": false,
+     "items": 49,
+     "options": 49,
+     "entries": 196
+    },
+    "k2_first": {
+     "nodes": 496,
+     "empty": 117,
+     "solutions": 56,
+     "aborted": false,
+     "items": 49,
+     "options": 49,
+     "entries": 196
+    },
+    "k2_slim": {
+     "nodes": 473,
+     "empty": 109,
+     "solutions": 56,
+     "aborted": false,
+     "items": 47,
+     "options": 49,
+     "entries": 184
+    },
+    "k0": {
+     "nodes": 3000000,
+     "empty": 0,
+     "solutions": 1673864,
+     "aborted": true,
+     "items": 43,
+     "options": 144,
+     "entries": 432
+    }
+   },
+   {
+    "seed": 10,
+    "options": 20,
+    "entries": 40,
+    "m": {
+     "grad": {
+      "nodes": 4127,
+      "closings": 3120,
+      "solutions": 2040
+     },
+     "k0_count": 761425920,
+     "grad_kurz": {
+      "nodes": 4369,
+      "closings": 2970,
+      "solutions": 2040
+     },
+     "laenge": {
+      "nodes": 8453,
+      "closings": 3924,
+      "solutions": 2040
+     },
+     "bruch": {
+      "nodes": 4175,
+      "closings": 6120,
+      "solutions": 2040
+     }
+    },
+    "k1": {
+     "nodes": 29212,
+     "empty": 4177,
+     "solutions": 2040,
+     "aborted": false,
+     "items": 107,
+     "options": 185,
+     "entries": 1685
+    },
+    "k2": {
+     "nodes": 11736,
+     "empty": 3366,
+     "solutions": 2040,
+     "aborted": false,
+     "items": 72,
+     "options": 77,
+     "entries": 387
+    },
+    "k2_item": {
+     "nodes": 12485,
+     "empty": 3498,
+     "solutions": 2040,
+     "aborted": false,
+     "items": 72,
+     "options": 77,
+     "entries": 387
+    },
+    "k2_first": {
+     "nodes": 12228,
+     "empty": 3423,
+     "solutions": 2040,
+     "aborted": false,
+     "items": 72,
+     "options": 77,
+     "entries": 387
+    },
+    "k2_slim": {
+     "nodes": 11742,
+     "empty": 3366,
+     "solutions": 2040,
+     "aborted": false,
+     "items": 63,
+     "options": 77,
+     "entries": 353
+    },
+    "k0": {
+     "nodes": 3000000,
+     "empty": 0,
+     "solutions": 1922992,
+     "aborted": true,
+     "items": 47,
+     "options": 180,
+     "entries": 540
+    }
+   }
+  ],
+  "d55i": [
+   {
+    "seed": 1,
+    "options": 23,
+    "entries": 46,
+    "m": {
+     "grad": {
+      "nodes": 14493,
+      "closings": 16353,
+      "solutions": 7701
+     },
+     "k0_count": 3980125569024,
+     "grad_kurz": {
+      "nodes": 15156,
+      "closings": 14861,
+      "solutions": 7701
+     },
+     "laenge": {
+      "nodes": 30496,
+      "closings": 19194,
+      "solutions": 7701
+     },
+     "bruch": {
+      "nodes": 14701,
+      "closings": 27795,
+      "solutions": 7701
+     }
+    },
+    "k1": {
+     "nodes": 252334,
+     "empty": 42566,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 150,
+     "options": 286,
+     "entries": 2795
+    },
+    "k2": {
+     "nodes": 70202,
+     "empty": 21235,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 107,
+     "options": 105,
+     "entries": 593
+    },
+    "k2_item": {
+     "nodes": 74181,
+     "empty": 20887,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 107,
+     "options": 105,
+     "entries": 593
+    },
+    "k2_first": {
+     "nodes": 77938,
+     "empty": 26191,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 107,
+     "options": 105,
+     "entries": 593
+    },
+    "k2_slim": {
+     "nodes": 70844,
+     "empty": 21243,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 85,
+     "options": 105,
+     "entries": 500
+    }
+   },
+   {
+    "seed": 2,
+    "options": 25,
+    "entries": 50,
+    "m": {
+     "grad": {
+      "nodes": 83407,
+      "closings": 97075,
+      "solutions": 45840
+     },
+     "k0_count": 23425402798080,
+     "grad_kurz": {
+      "nodes": 90239,
+      "closings": 87710,
+      "solutions": 45840
+     },
+     "laenge": {
+      "nodes": 156894,
+      "closings": 106733,
+      "solutions": 45840
+     },
+     "bruch": {
+      "nodes": 83097,
+      "closings": 165000,
+      "solutions": 45840
+     }
+    },
+    "k1": {
+     "nodes": 1271091,
+     "empty": 236627,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 160,
+     "options": 310,
+     "entries": 3185
+    },
+    "k2": {
+     "nodes": 410897,
+     "empty": 125658,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 125,
+     "options": 127,
+     "entries": 832
+    },
+    "k2_item": {
+     "nodes": 442604,
+     "empty": 128964,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 125,
+     "options": 127,
+     "entries": 832
+    },
+    "k2_first": {
+     "nodes": 428040,
+     "empty": 140039,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 125,
+     "options": 127,
+     "entries": 832
+    },
+    "k2_slim": {
+     "nodes": 413840,
+     "empty": 126176,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 95,
+     "options": 127,
+     "entries": 680
+    }
+   },
+   {
+    "seed": 3,
+    "options": 24,
+    "entries": 48,
+    "m": {
+     "grad": {
+      "nodes": 34001,
+      "closings": 40076,
+      "solutions": 18336
+     },
+     "k0_count": 9370161119232,
+     "grad_kurz": {
+      "nodes": 36097,
+      "closings": 35084,
+      "solutions": 18336
+     },
+     "laenge": {
+      "nodes": 59899,
+      "closings": 40732,
+      "solutions": 18336
+     },
+     "bruch": {
+      "nodes": 33928,
+      "closings": 66000,
+      "solutions": 18336
+     }
+    },
+    "k1": {
+     "nodes": 551466,
+     "empty": 98623,
+     "solutions": 18336,
+     "aborted": false,
+     "items": 155,
+     "options": 298,
+     "entries": 2990
+    },
+    "k2": {
+     "nodes": 149581,
+     "empty": 46515,
+     "solutions": 18336,
+     "aborted": false,
+     "items": 116,
+     "options": 116,
+     "entries": 713
+    },
+    "k2_item": {
+     "nodes": 153939,
+     "empty": 46913,
+     "solutions": 18336,
+     "aborted": false,
+     "items": 116,
+     "options": 116,
+     "entries": 713
+    },
+    "k2_first": {
+     "nodes": 155032,
+     "empty": 54054,
+     "solutions": 18336,
+     "aborted": false,
+     "items": 116,
+     "options": 116,
+     "entries": 713
+    },
+    "k2_slim": {
+     "nodes": 150955,
+     "empty": 46754,
+     "solutions": 18336,
+     "aborted": false,
+     "items": 90,
+     "options": 116,
+     "entries": 590
+    }
+   },
+   {
+    "seed": 4,
+    "options": 23,
+    "entries": 46,
+    "m": {
+     "grad": {
+      "nodes": 14493,
+      "closings": 16353,
+      "solutions": 7701
+     },
+     "k0_count": 3980125569024,
+     "grad_kurz": {
+      "nodes": 15156,
+      "closings": 14861,
+      "solutions": 7701
+     },
+     "laenge": {
+      "nodes": 31628,
+      "closings": 20040,
+      "solutions": 7701
+     },
+     "bruch": {
+      "nodes": 14701,
+      "closings": 27795,
+      "solutions": 7701
+     }
+    },
+    "k1": {
+     "nodes": 284299,
+     "empty": 47349,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 150,
+     "options": 286,
+     "entries": 2795
+    },
+    "k2": {
+     "nodes": 72977,
+     "empty": 20636,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 107,
+     "options": 104,
+     "entries": 575
+    },
+    "k2_item": {
+     "nodes": 78896,
+     "empty": 21279,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 107,
+     "options": 104,
+     "entries": 575
+    },
+    "k2_first": {
+     "nodes": 83545,
+     "empty": 27319,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 107,
+     "options": 104,
+     "entries": 575
+    },
+    "k2_slim": {
+     "nodes": 73314,
+     "empty": 20663,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 85,
+     "options": 104,
+     "entries": 489
+    }
+   },
+   {
+    "seed": 5,
+    "options": 23,
+    "entries": 46,
+    "m": {
+     "grad": {
+      "nodes": 11231,
+      "closings": 11210,
+      "solutions": 5868
+     },
+     "k0_count": 2819819962368,
+     "grad_kurz": {
+      "nodes": 11505,
+      "closings": 10634,
+      "solutions": 5868
+     },
+     "laenge": {
+      "nodes": 18704,
+      "closings": 12078,
+      "solutions": 5868
+     },
+     "bruch": {
+      "nodes": 11167,
+      "closings": 20820,
+      "solutions": 5868
+     }
+    },
+    "k1": {
+     "nodes": 194340,
+     "empty": 33648,
+     "solutions": 5868,
+     "aborted": false,
+     "items": 150,
+     "options": 286,
+     "entries": 2813
+    },
+    "k2": {
+     "nodes": 42009,
+     "empty": 13535,
+     "solutions": 5868,
+     "aborted": false,
+     "items": 108,
+     "options": 106,
+     "entries": 634
+    },
+    "k2_item": {
+     "nodes": 43518,
+     "empty": 14032,
+     "solutions": 5868,
+     "aborted": false,
+     "items": 108,
+     "options": 106,
+     "entries": 634
+    },
+    "k2_first": {
+     "nodes": 43888,
+     "empty": 15464,
+     "solutions": 5868,
+     "aborted": false,
+     "items": 108,
+     "options": 106,
+     "entries": 634
+    },
+    "k2_slim": {
+     "nodes": 42312,
+     "empty": 13600,
+     "solutions": 5868,
+     "aborted": false,
+     "items": 85,
+     "options": 106,
+     "entries": 523
+    }
+   },
+   {
+    "seed": 6,
+    "options": 25,
+    "entries": 50,
+    "m": {
+     "grad": {
+      "nodes": 83407,
+      "closings": 97075,
+      "solutions": 45840
+     },
+     "k0_count": 23425402798080,
+     "grad_kurz": {
+      "nodes": 90239,
+      "closings": 87710,
+      "solutions": 45840
+     },
+     "laenge": {
+      "nodes": 156894,
+      "closings": 106733,
+      "solutions": 45840
+     },
+     "bruch": {
+      "nodes": 83097,
+      "closings": 165000,
+      "solutions": 45840
+     }
+    },
+    "k1": {
+     "nodes": 1271091,
+     "empty": 236627,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 160,
+     "options": 310,
+     "entries": 3185
+    },
+    "k2": {
+     "nodes": 410897,
+     "empty": 125658,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 125,
+     "options": 127,
+     "entries": 832
+    },
+    "k2_item": {
+     "nodes": 442604,
+     "empty": 128964,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 125,
+     "options": 127,
+     "entries": 832
+    },
+    "k2_first": {
+     "nodes": 428040,
+     "empty": 140039,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 125,
+     "options": 127,
+     "entries": 832
+    },
+    "k2_slim": {
+     "nodes": 413840,
+     "empty": 126176,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 95,
+     "options": 127,
+     "entries": 680
+    }
+   },
+   {
+    "seed": 7,
+    "options": 25,
+    "entries": 50,
+    "m": {
+     "grad": {
+      "nodes": 83407,
+      "closings": 97075,
+      "solutions": 45840
+     },
+     "k0_count": 23425402798080,
+     "grad_kurz": {
+      "nodes": 90239,
+      "closings": 87710,
+      "solutions": 45840
+     },
+     "laenge": {
+      "nodes": 156894,
+      "closings": 106733,
+      "solutions": 45840
+     },
+     "bruch": {
+      "nodes": 83097,
+      "closings": 165000,
+      "solutions": 45840
+     }
+    },
+    "k1": {
+     "nodes": 1271091,
+     "empty": 236627,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 160,
+     "options": 310,
+     "entries": 3185
+    },
+    "k2": {
+     "nodes": 410897,
+     "empty": 125658,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 125,
+     "options": 127,
+     "entries": 832
+    },
+    "k2_item": {
+     "nodes": 442604,
+     "empty": 128964,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 125,
+     "options": 127,
+     "entries": 832
+    },
+    "k2_first": {
+     "nodes": 428040,
+     "empty": 140039,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 125,
+     "options": 127,
+     "entries": 832
+    },
+    "k2_slim": {
+     "nodes": 413840,
+     "empty": 126176,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 95,
+     "options": 127,
+     "entries": 680
+    }
+   },
+   {
+    "seed": 8,
+    "options": 25,
+    "entries": 50,
+    "m": {
+     "grad": {
+      "nodes": 83407,
+      "closings": 97075,
+      "solutions": 45840
+     },
+     "k0_count": 23425402798080,
+     "grad_kurz": {
+      "nodes": 90239,
+      "closings": 87710,
+      "solutions": 45840
+     },
+     "laenge": {
+      "nodes": 156894,
+      "closings": 106733,
+      "solutions": 45840
+     },
+     "bruch": {
+      "nodes": 83097,
+      "closings": 165000,
+      "solutions": 45840
+     }
+    },
+    "k1": {
+     "nodes": 1271091,
+     "empty": 236627,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 160,
+     "options": 310,
+     "entries": 3185
+    },
+    "k2": {
+     "nodes": 410897,
+     "empty": 125658,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 125,
+     "options": 127,
+     "entries": 832
+    },
+    "k2_item": {
+     "nodes": 442604,
+     "empty": 128964,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 125,
+     "options": 127,
+     "entries": 832
+    },
+    "k2_first": {
+     "nodes": 428040,
+     "empty": 140039,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 125,
+     "options": 127,
+     "entries": 832
+    },
+    "k2_slim": {
+     "nodes": 413840,
+     "empty": 126176,
+     "solutions": 45840,
+     "aborted": false,
+     "items": 95,
+     "options": 127,
+     "entries": 680
+    }
+   },
+   {
+    "seed": 9,
+    "options": 23,
+    "entries": 46,
+    "m": {
+     "grad": {
+      "nodes": 14550,
+      "closings": 16394,
+      "solutions": 7701
+     },
+     "k0_count": 3980125569024,
+     "grad_kurz": {
+      "nodes": 15168,
+      "closings": 14870,
+      "solutions": 7701
+     },
+     "laenge": {
+      "nodes": 29453,
+      "closings": 17800,
+      "solutions": 7701
+     },
+     "bruch": {
+      "nodes": 14529,
+      "closings": 27795,
+      "solutions": 7701
+     }
+    },
+    "k1": {
+     "nodes": 318177,
+     "empty": 50615,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 150,
+     "options": 286,
+     "entries": 2795
+    },
+    "k2": {
+     "nodes": 66142,
+     "empty": 21835,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 107,
+     "options": 104,
+     "entries": 574
+    },
+    "k2_item": {
+     "nodes": 67279,
+     "empty": 20438,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 107,
+     "options": 104,
+     "entries": 574
+    },
+    "k2_first": {
+     "nodes": 67539,
+     "empty": 24943,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 107,
+     "options": 104,
+     "entries": 574
+    },
+    "k2_slim": {
+     "nodes": 66658,
+     "empty": 21840,
+     "solutions": 7701,
+     "aborted": false,
+     "items": 85,
+     "options": 104,
+     "entries": 488
+    }
+   },
+   {
+    "seed": 10,
+    "options": 22,
+    "entries": 44,
+    "m": {
+     "grad": {
+      "nodes": 6715,
+      "closings": 7449,
+      "solutions": 3392
+     },
+     "k0_count": 1793023672320,
+     "grad_kurz": {
+      "nodes": 6857,
+      "closings": 6813,
+      "solutions": 3392
+     },
+     "laenge": {
+      "nodes": 11662,
+      "closings": 7909,
+      "solutions": 3392
+     },
+     "bruch": {
+      "nodes": 6806,
+      "closings": 12310,
+      "solutions": 3392
+     }
+    },
+    "k1": {
+     "nodes": 159160,
+     "empty": 24224,
+     "solutions": 3392,
+     "aborted": false,
+     "items": 145,
+     "options": 274,
+     "entries": 2600
+    },
+    "k2": {
+     "nodes": 28295,
+     "empty": 8456,
+     "solutions": 3392,
+     "aborted": false,
+     "items": 98,
+     "options": 96,
+     "entries": 500
+    },
+    "k2_item": {
+     "nodes": 30020,
+     "empty": 8637,
+     "solutions": 3392,
+     "aborted": false,
+     "items": 98,
+     "options": 96,
+     "entries": 500
+    },
+    "k2_first": {
+     "nodes": 31823,
+     "empty": 11410,
+     "solutions": 3392,
+     "aborted": false,
+     "items": 98,
+     "options": 96,
+     "entries": 500
+    },
+    "k2_slim": {
+     "nodes": 28310,
+     "empty": 8456,
+     "solutions": 3392,
+     "aborted": false,
+     "items": 80,
+     "options": 96,
+     "entries": 432
+    }
+   }
+  ],
+  "d55g": [
+   {
+    "seed": 1,
+    "options": 21,
+    "entries": 42,
+    "m": {
+     "grad": {
+      "nodes": 116,
+      "closings": 0,
+      "solutions": 29
+     },
+     "k0_count": 1753519104,
+     "grad_kurz": {
+      "nodes": 125,
+      "closings": 0,
+      "solutions": 29
+     },
+     "laenge": {
+      "nodes": 260,
+      "closings": 0,
+      "solutions": 29
+     },
+     "bruch": {
+      "nodes": 116,
+      "closings": 0,
+      "solutions": 29
+     }
+    },
+    "k1": {
+     "nodes": 1449,
+     "empty": 0,
+     "solutions": 29,
+     "aborted": false,
+     "items": 114,
+     "options": 189,
+     "entries": 1722
+    },
+    "k2": {
+     "nodes": 320,
+     "empty": 0,
+     "solutions": 29,
+     "aborted": false,
+     "items": 58,
+     "options": 49,
+     "entries": 191
+    },
+    "k2_item": {
+     "nodes": 341,
+     "empty": 0,
+     "solutions": 29,
+     "aborted": false,
+     "items": 58,
+     "options": 49,
+     "entries": 191
+    },
+    "k2_first": {
+     "nodes": 372,
+     "empty": 0,
+     "solutions": 29,
+     "aborted": false,
+     "items": 58,
+     "options": 49,
+     "entries": 191
+    },
+    "k2_slim": {
+     "nodes": 320,
+     "empty": 0,
+     "solutions": 29,
+     "aborted": false,
+     "items": 54,
+     "options": 49,
+     "entries": 181
+    }
+   },
+   {
+    "seed": 2,
+    "options": 25,
+    "entries": 50,
+    "m": {
+     "grad": {
+      "nodes": 6938,
+      "closings": 0,
+      "solutions": 2040
+     },
+     "k0_count": 123350999040,
+     "grad_kurz": {
+      "nodes": 7189,
+      "closings": 0,
+      "solutions": 2040
+     },
+     "laenge": {
+      "nodes": 12095,
+      "closings": 0,
+      "solutions": 2040
+     },
+     "bruch": {
+      "nodes": 7035,
+      "closings": 0,
+      "solutions": 2040
+     }
+    },
+    "k1": {
+     "nodes": 30621,
+     "empty": 0,
+     "solutions": 2040,
+     "aborted": false,
+     "items": 130,
+     "options": 225,
+     "entries": 2250
+    },
+    "k2": {
+     "nodes": 14729,
+     "empty": 0,
+     "solutions": 2040,
+     "aborted": false,
+     "items": 80,
+     "options": 81,
+     "entries": 414
+    },
+    "k2_item": {
+     "nodes": 15774,
+     "empty": 0,
+     "solutions": 2040,
+     "aborted": false,
+     "items": 80,
+     "options": 81,
+     "entries": 414
+    },
+    "k2_first": {
+     "nodes": 15432,
+     "empty": 0,
+     "solutions": 2040,
+     "aborted": false,
+     "items": 80,
+     "options": 81,
+     "entries": 414
+    },
+    "k2_slim": {
+     "nodes": 14750,
+     "empty": 0,
+     "solutions": 2040,
+     "aborted": false,
+     "items": 70,
+     "options": 81,
+     "entries": 378
+    }
+   },
+   {
+    "seed": 3,
+    "options": 24,
+    "entries": 48,
+    "m": {
+     "grad": {
+      "nodes": 2776,
+      "closings": 0,
+      "solutions": 816
+     },
+     "k0_count": 49340399616,
+     "grad_kurz": {
+      "nodes": 2877,
+      "closings": 0,
+      "solutions": 816
+     },
+     "laenge": {
+      "nodes": 4347,
+      "closings": 0,
+      "solutions": 816
+     },
+     "bruch": {
+      "nodes": 2783,
+      "closings": 0,
+      "solutions": 816
+     }
+    },
+    "k1": {
+     "nodes": 13107,
+     "empty": 0,
+     "solutions": 816,
+     "aborted": false,
+     "items": 126,
+     "options": 216,
+     "entries": 2112
+    },
+    "k2": {
+     "nodes": 4730,
+     "empty": 0,
+     "solutions": 816,
+     "aborted": false,
+     "items": 74,
+     "options": 76,
+     "entries": 384
+    },
+    "k2_item": {
+     "nodes": 4956,
+     "empty": 0,
+     "solutions": 816,
+     "aborted": false,
+     "items": 74,
+     "options": 76,
+     "entries": 384
+    },
+    "k2_first": {
+     "nodes": 4818,
+     "empty": 0,
+     "solutions": 816,
+     "aborted": false,
+     "items": 74,
+     "options": 76,
+     "entries": 384
+    },
+    "k2_slim": {
+     "nodes": 4730,
+     "empty": 0,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 76,
+     "entries": 352
+    }
+   },
+   {
+    "seed": 4,
+    "options": 24,
+    "entries": 48,
+    "m": {
+     "grad": {
+      "nodes": 2776,
+      "closings": 0,
+      "solutions": 816
+     },
+     "k0_count": 49340399616,
+     "grad_kurz": {
+      "nodes": 2877,
+      "closings": 0,
+      "solutions": 816
+     },
+     "laenge": {
+      "nodes": 4521,
+      "closings": 0,
+      "solutions": 816
+     },
+     "bruch": {
+      "nodes": 2832,
+      "closings": 0,
+      "solutions": 816
+     }
+    },
+    "k1": {
+     "nodes": 13126,
+     "empty": 0,
+     "solutions": 816,
+     "aborted": false,
+     "items": 126,
+     "options": 216,
+     "entries": 2112
+    },
+    "k2": {
+     "nodes": 5179,
+     "empty": 0,
+     "solutions": 816,
+     "aborted": false,
+     "items": 74,
+     "options": 73,
+     "entries": 352
+    },
+    "k2_item": {
+     "nodes": 5536,
+     "empty": 0,
+     "solutions": 816,
+     "aborted": false,
+     "items": 74,
+     "options": 73,
+     "entries": 352
+    },
+    "k2_first": {
+     "nodes": 5345,
+     "empty": 0,
+     "solutions": 816,
+     "aborted": false,
+     "items": 74,
+     "options": 73,
+     "entries": 352
+    },
+    "k2_slim": {
+     "nodes": 5179,
+     "empty": 0,
+     "solutions": 816,
+     "aborted": false,
+     "items": 66,
+     "options": 73,
+     "entries": 324
+    }
+   },
+   {
+    "seed": 5,
+    "options": 23,
+    "entries": 46,
+    "m": {
+     "grad": {
+      "nodes": 1301,
+      "closings": 0,
+      "solutions": 357
+     },
+     "k0_count": 21586424832,
+     "grad_kurz": {
+      "nodes": 1485,
+      "closings": 0,
+      "solutions": 357
+     },
+     "laenge": {
+      "nodes": 2194,
+      "closings": 0,
+      "solutions": 357
+     },
+     "bruch": {
+      "nodes": 1300,
+      "closings": 0,
+      "solutions": 357
+     }
+    },
+    "k1": {
+     "nodes": 10717,
+     "empty": 0,
+     "solutions": 357,
+     "aborted": false,
+     "items": 122,
+     "options": 207,
+     "entries": 1974
+    },
+    "k2": {
+     "nodes": 2358,
+     "empty": 0,
+     "solutions": 357,
+     "aborted": false,
+     "items": 68,
+     "options": 67,
+     "entries": 308
+    },
+    "k2_item": {
+     "nodes": 2551,
+     "empty": 0,
+     "solutions": 357,
+     "aborted": false,
+     "items": 68,
+     "options": 67,
+     "entries": 308
+    },
+    "k2_first": {
+     "nodes": 2358,
+     "empty": 0,
+     "solutions": 357,
+     "aborted": false,
+     "items": 68,
+     "options": 67,
+     "entries": 308
+    },
+    "k2_slim": {
+     "nodes": 2358,
+     "empty": 0,
+     "solutions": 357,
+     "aborted": false,
+     "items": 62,
+     "options": 67,
+     "entries": 288
+    }
+   },
+   {
+    "seed": 6,
+    "options": 22,
+    "entries": 44,
+    "m": {
+     "grad": {
+      "nodes": 373,
+      "closings": 0,
+      "solutions": 102
+     },
+     "k0_count": 6167549952,
+     "grad_kurz": {
+      "nodes": 443,
+      "closings": 0,
+      "solutions": 102
+     },
+     "laenge": {
+      "nodes": 573,
+      "closings": 0,
+      "solutions": 102
+     },
+     "bruch": {
+      "nodes": 373,
+      "closings": 0,
+      "solutions": 102
+     }
+    },
+    "k1": {
+     "nodes": 2640,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 118,
+     "options": 198,
+     "entries": 1848
+    },
+    "k2": {
+     "nodes": 801,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 63,
+     "options": 59,
+     "entries": 264
+    },
+    "k2_item": {
+     "nodes": 751,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 63,
+     "options": 59,
+     "entries": 264
+    },
+    "k2_first": {
+     "nodes": 962,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 63,
+     "options": 59,
+     "entries": 264
+    },
+    "k2_slim": {
+     "nodes": 801,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 58,
+     "options": 59,
+     "entries": 244
+    }
+   },
+   {
+    "seed": 7,
+    "options": 23,
+    "entries": 46,
+    "m": {
+     "grad": {
+      "nodes": 1321,
+      "closings": 0,
+      "solutions": 357
+     },
+     "k0_count": 21586424832,
+     "grad_kurz": {
+      "nodes": 1461,
+      "closings": 0,
+      "solutions": 357
+     },
+     "laenge": {
+      "nodes": 2231,
+      "closings": 0,
+      "solutions": 357
+     },
+     "bruch": {
+      "nodes": 1321,
+      "closings": 0,
+      "solutions": 357
+     }
+    },
+    "k1": {
+     "nodes": 13044,
+     "empty": 0,
+     "solutions": 357,
+     "aborted": false,
+     "items": 122,
+     "options": 207,
+     "entries": 1974
+    },
+    "k2": {
+     "nodes": 2873,
+     "empty": 0,
+     "solutions": 357,
+     "aborted": false,
+     "items": 68,
+     "options": 67,
+     "entries": 306
+    },
+    "k2_item": {
+     "nodes": 2577,
+     "empty": 0,
+     "solutions": 357,
+     "aborted": false,
+     "items": 68,
+     "options": 67,
+     "entries": 306
+    },
+    "k2_first": {
+     "nodes": 3231,
+     "empty": 0,
+     "solutions": 357,
+     "aborted": false,
+     "items": 68,
+     "options": 67,
+     "entries": 306
+    },
+    "k2_slim": {
+     "nodes": 2873,
+     "empty": 0,
+     "solutions": 357,
+     "aborted": false,
+     "items": 62,
+     "options": 67,
+     "entries": 286
+    }
+   },
+   {
+    "seed": 8,
+    "options": 22,
+    "entries": 44,
+    "m": {
+     "grad": {
+      "nodes": 397,
+      "closings": 0,
+      "solutions": 102
+     },
+     "k0_count": 6167549952,
+     "grad_kurz": {
+      "nodes": 427,
+      "closings": 0,
+      "solutions": 102
+     },
+     "laenge": {
+      "nodes": 618,
+      "closings": 0,
+      "solutions": 102
+     },
+     "bruch": {
+      "nodes": 397,
+      "closings": 0,
+      "solutions": 102
+     }
+    },
+    "k1": {
+     "nodes": 4198,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 118,
+     "options": 198,
+     "entries": 1848
+    },
+    "k2": {
+     "nodes": 778,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 63,
+     "options": 57,
+     "entries": 243
+    },
+    "k2_item": {
+     "nodes": 792,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 63,
+     "options": 57,
+     "entries": 243
+    },
+    "k2_first": {
+     "nodes": 836,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 63,
+     "options": 57,
+     "entries": 243
+    },
+    "k2_slim": {
+     "nodes": 778,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 58,
+     "options": 57,
+     "entries": 229
+    }
+   },
+   {
+    "seed": 9,
+    "options": 22,
+    "entries": 44,
+    "m": {
+     "grad": {
+      "nodes": 643,
+      "closings": 0,
+      "solutions": 170
+     },
+     "k0_count": 10279249920,
+     "grad_kurz": {
+      "nodes": 773,
+      "closings": 0,
+      "solutions": 170
+     },
+     "laenge": {
+      "nodes": 1044,
+      "closings": 0,
+      "solutions": 170
+     },
+     "bruch": {
+      "nodes": 643,
+      "closings": 0,
+      "solutions": 170
+     }
+    },
+    "k1": {
+     "nodes": 4500,
+     "empty": 0,
+     "solutions": 170,
+     "aborted": false,
+     "items": 118,
+     "options": 198,
+     "entries": 1836
+    },
+    "k2": {
+     "nodes": 988,
+     "empty": 0,
+     "solutions": 170,
+     "aborted": false,
+     "items": 62,
+     "options": 57,
+     "entries": 228
+    },
+    "k2_item": {
+     "nodes": 1078,
+     "empty": 0,
+     "solutions": 170,
+     "aborted": false,
+     "items": 62,
+     "options": 57,
+     "entries": 228
+    },
+    "k2_first": {
+     "nodes": 1028,
+     "empty": 0,
+     "solutions": 170,
+     "aborted": false,
+     "items": 62,
+     "options": 57,
+     "entries": 228
+    },
+    "k2_slim": {
+     "nodes": 988,
+     "empty": 0,
+     "solutions": 170,
+     "aborted": false,
+     "items": 58,
+     "options": 57,
+     "entries": 218
+    }
+   },
+   {
+    "seed": 10,
+    "options": 22,
+    "entries": 44,
+    "m": {
+     "grad": {
+      "nodes": 376,
+      "closings": 0,
+      "solutions": 102
+     },
+     "k0_count": 6167549952,
+     "grad_kurz": {
+      "nodes": 443,
+      "closings": 0,
+      "solutions": 102
+     },
+     "laenge": {
+      "nodes": 597,
+      "closings": 0,
+      "solutions": 102
+     },
+     "bruch": {
+      "nodes": 378,
+      "closings": 0,
+      "solutions": 102
+     }
+    },
+    "k1": {
+     "nodes": 3099,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 118,
+     "options": 198,
+     "entries": 1848
+    },
+    "k2": {
+     "nodes": 635,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 63,
+     "options": 58,
+     "entries": 253
+    },
+    "k2_item": {
+     "nodes": 660,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 63,
+     "options": 58,
+     "entries": 253
+    },
+    "k2_first": {
+     "nodes": 643,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 63,
+     "options": 58,
+     "entries": 253
+    },
+    "k2_slim": {
+     "nodes": 635,
+     "empty": 0,
+     "solutions": 102,
+     "aborted": false,
+     "items": 58,
+     "options": 58,
+     "entries": 235
+    }
+   }
+  ],
+  "d57": [
+   {
+    "seed": 1,
+    "options": 24,
+    "entries": 48,
+    "m": {
+     "grad": {
+      "nodes": 2073,
+      "closings": 2266,
+      "solutions": 968
+     },
+     "k0_count": 2890432512,
+     "grad_kurz": {
+      "nodes": 2939,
+      "closings": 2698,
+      "solutions": 968
+     },
+     "laenge": {
+      "nodes": 6386,
+      "closings": 2653,
+      "solutions": 968
+     },
+     "bruch": {
+      "nodes": 2201,
+      "closings": 5808,
+      "solutions": 968
+     }
+    },
+    "k1": {
+     "nodes": 25201,
+     "empty": 3561,
+     "solutions": 968,
+     "aborted": false,
+     "items": 132,
+     "options": 223,
+     "entries": 1951
+    },
+    "k2": {
+     "nodes": 8230,
+     "empty": 2708,
+     "solutions": 968,
+     "aborted": false,
+     "items": 81,
+     "options": 86,
+     "entries": 415
+    },
+    "k2_item": {
+     "nodes": 9209,
+     "empty": 2792,
+     "solutions": 968,
+     "aborted": false,
+     "items": 81,
+     "options": 86,
+     "entries": 415
+    },
+    "k2_first": {
+     "nodes": 8213,
+     "empty": 2852,
+     "solutions": 968,
+     "aborted": false,
+     "items": 81,
+     "options": 86,
+     "entries": 415
+    },
+    "k2_slim": {
+     "nodes": 8276,
+     "empty": 2708,
+     "solutions": 968,
+     "aborted": false,
+     "items": 74,
+     "options": 86,
+     "entries": 379
+    }
+   },
+   {
+    "seed": 2,
+    "options": 30,
+    "entries": 60,
+    "m": {
+     "grad": {
+      "nodes": 80404,
+      "closings": 101759,
+      "solutions": 38568
+     },
+     "k0_count": 115163430912,
+     "grad_kurz": {
+      "nodes": 87292,
+      "closings": 103146,
+      "solutions": 38568
+     },
+     "laenge": {
+      "nodes": 209939,
+      "closings": 103001,
+      "solutions": 38568
+     },
+     "bruch": {
+      "nodes": 74218,
+      "closings": 231408,
+      "solutions": 38568
+     }
+    },
+    "k1": {
+     "nodes": 871666,
+     "empty": 116903,
+     "solutions": 38568,
+     "aborted": false,
+     "items": 156,
+     "options": 277,
+     "entries": 2803
+    },
+    "k2": {
+     "nodes": 346381,
+     "empty": 87800,
+     "solutions": 38568,
+     "aborted": false,
+     "items": 117,
+     "options": 129,
+     "entries": 826
+    },
+    "k2_item": {
+     "nodes": 509992,
+     "empty": 88303,
+     "solutions": 38568,
+     "aborted": false,
+     "items": 117,
+     "options": 129,
+     "entries": 826
+    },
+    "k2_first": {
+     "nodes": 322543,
+     "empty": 101089,
+     "solutions": 38568,
+     "aborted": false,
+     "items": 117,
+     "options": 129,
+     "entries": 826
+    },
+    "k2_slim": {
+     "nodes": 347132,
+     "empty": 87633,
+     "solutions": 38568,
+     "aborted": false,
+     "items": 98,
+     "options": 129,
+     "entries": 717
+    }
+   },
+   {
+    "seed": 3,
+    "options": 29,
+    "entries": 58,
+    "m": {
+     "grad": {
+      "nodes": 24300,
+      "closings": 30048,
+      "solutions": 11301
+     },
+     "k0_count": 33744605184,
+     "grad_kurz": {
+      "nodes": 25834,
+      "closings": 29618,
+      "solutions": 11301
+     },
+     "laenge": {
+      "nodes": 67170,
+      "closings": 30858,
+      "solutions": 11301
+     },
+     "bruch": {
+      "nodes": 20612,
+      "closings": 67806,
+      "solutions": 11301
+     }
+    },
+    "k1": {
+     "nodes": 223215,
+     "empty": 35569,
+     "solutions": 11301,
+     "aborted": false,
+     "items": 152,
+     "options": 268,
+     "entries": 2677
+    },
+    "k2": {
+     "nodes": 79110,
+     "empty": 26520,
+     "solutions": 11301,
+     "aborted": false,
+     "items": 111,
+     "options": 127,
+     "entries": 856
+    },
+    "k2_item": {
+     "nodes": 92165,
+     "empty": 26404,
+     "solutions": 11301,
+     "aborted": false,
+     "items": 111,
+     "options": 127,
+     "entries": 856
+    },
+    "k2_first": {
+     "nodes": 77146,
+     "empty": 28667,
+     "solutions": 11301,
+     "aborted": false,
+     "items": 111,
+     "options": 127,
+     "entries": 856
+    },
+    "k2_slim": {
+     "nodes": 79154,
+     "empty": 26491,
+     "solutions": 11301,
+     "aborted": false,
+     "items": 94,
+     "options": 127,
+     "entries": 733
+    }
+   },
+   {
+    "seed": 4,
+    "options": 28,
+    "entries": 56,
+    "m": {
+     "grad": {
+      "nodes": 24365,
+      "closings": 24148,
+      "solutions": 10083
+     },
+     "k0_count": 30107676672,
+     "grad_kurz": {
+      "nodes": 25364,
+      "closings": 23437,
+      "solutions": 10083
+     },
+     "laenge": {
+      "nodes": 59382,
+      "closings": 26378,
+      "solutions": 10083
+     },
+     "bruch": {
+      "nodes": 22257,
+      "closings": 60498,
+      "solutions": 10083
+     }
+    },
+    "k1": {
+     "nodes": 166103,
+     "empty": 26015,
+     "solutions": 10083,
+     "aborted": false,
+     "items": 148,
+     "options": 259,
+     "entries": 2515
+    },
+    "k2": {
+     "nodes": 108609,
+     "empty": 19757,
+     "solutions": 10083,
+     "aborted": false,
+     "items": 105,
+     "options": 113,
+     "entries": 651
+    },
+    "k2_item": {
+     "nodes": 130899,
+     "empty": 24589,
+     "solutions": 10083,
+     "aborted": false,
+     "items": 105,
+     "options": 113,
+     "entries": 651
+    },
+    "k2_first": {
+     "nodes": 101505,
+     "empty": 29404,
+     "solutions": 10083,
+     "aborted": false,
+     "items": 105,
+     "options": 113,
+     "entries": 651
+    },
+    "k2_slim": {
+     "nodes": 109275,
+     "empty": 19720,
+     "solutions": 10083,
+     "aborted": false,
+     "items": 90,
+     "options": 113,
+     "entries": 575
+    }
+   },
+   {
+    "seed": 5,
+    "options": 29,
+    "entries": 58,
+    "m": {
+     "grad": {
+      "nodes": 48490,
+      "closings": 56040,
+      "solutions": 21401
+     },
+     "k0_count": 63903043584,
+     "grad_kurz": {
+      "nodes": 50700,
+      "closings": 53544,
+      "solutions": 21401
+     },
+     "laenge": {
+      "nodes": 129639,
+      "closings": 57874,
+      "solutions": 21401
+     },
+     "bruch": {
+      "nodes": 44275,
+      "closings": 128406,
+      "solutions": 21401
+     }
+    },
+    "k1": {
+     "nodes": 477595,
+     "empty": 55650,
+     "solutions": 21401,
+     "aborted": false,
+     "items": 152,
+     "options": 268,
+     "entries": 2653
+    },
+    "k2": {
+     "nodes": 235668,
+     "empty": 47754,
+     "solutions": 21401,
+     "aborted": false,
+     "items": 111,
+     "options": 121,
+     "entries": 722
+    },
+    "k2_item": {
+     "nodes": 341163,
+     "empty": 57488,
+     "solutions": 21401,
+     "aborted": false,
+     "items": 111,
+     "options": 121,
+     "entries": 722
+    },
+    "k2_first": {
+     "nodes": 223437,
+     "empty": 62806,
+     "solutions": 21401,
+     "aborted": false,
+     "items": 111,
+     "options": 121,
+     "entries": 722
+    },
+    "k2_slim": {
+     "nodes": 237088,
+     "empty": 47754,
+     "solutions": 21401,
+     "aborted": false,
+     "items": 94,
+     "options": 121,
+     "entries": 634
+    }
+   },
+   {
+    "seed": 6,
+    "options": 30,
+    "entries": 60,
+    "m": {
+     "grad": {
+      "nodes": 74746,
+      "closings": 98753,
+      "solutions": 36192
+     },
+     "k0_count": 108068732928,
+     "grad_kurz": {
+      "nodes": 82745,
+      "closings": 97458,
+      "solutions": 36192
+     },
+     "laenge": {
+      "nodes": 228530,
+      "closings": 99985,
+      "solutions": 36192
+     },
+     "bruch": {
+      "nodes": 69460,
+      "closings": 217152,
+      "solutions": 36192
+     }
+    },
+    "k1": {
+     "nodes": 725020,
+     "empty": 97873,
+     "solutions": 36192,
+     "aborted": false,
+     "items": 156,
+     "options": 277,
+     "entries": 2803
+    },
+    "k2": {
+     "nodes": 335726,
+     "empty": 97499,
+     "solutions": 36192,
+     "aborted": false,
+     "items": 117,
+     "options": 131,
+     "entries": 850
+    },
+    "k2_item": {
+     "nodes": 405472,
+     "empty": 107131,
+     "solutions": 36192,
+     "aborted": false,
+     "items": 117,
+     "options": 131,
+     "entries": 850
+    },
+    "k2_first": {
+     "nodes": 362938,
+     "empty": 109615,
+     "solutions": 36192,
+     "aborted": false,
+     "items": 117,
+     "options": 131,
+     "entries": 850
+    },
+    "k2_slim": {
+     "nodes": 335672,
+     "empty": 97189,
+     "solutions": 36192,
+     "aborted": false,
+     "items": 98,
+     "options": 131,
+     "entries": 735
+    }
+   },
+   {
+    "seed": 7,
+    "options": 30,
+    "entries": 60,
+    "m": {
+     "grad": {
+      "nodes": 92705,
+      "closings": 116384,
+      "solutions": 43168
+     },
+     "k0_count": 128898957312,
+     "grad_kurz": {
+      "nodes": 105095,
+      "closings": 115653,
+      "solutions": 43168
+     },
+     "laenge": {
+      "nodes": 252241,
+      "closings": 117663,
+      "solutions": 43168
+     },
+     "bruch": {
+      "nodes": 76742,
+      "closings": 259008,
+      "solutions": 43168
+     }
+    },
+    "k1": {
+     "nodes": 648609,
+     "empty": 116731,
+     "solutions": 43168,
+     "aborted": false,
+     "items": 156,
+     "options": 277,
+     "entries": 2791
+    },
+    "k2": {
+     "nodes": 405159,
+     "empty": 121317,
+     "solutions": 43168,
+     "aborted": false,
+     "items": 117,
+     "options": 129,
+     "entries": 813
+    },
+    "k2_item": {
+     "nodes": 483352,
+     "empty": 130781,
+     "solutions": 43168,
+     "aborted": false,
+     "items": 117,
+     "options": 129,
+     "entries": 813
+    },
+    "k2_first": {
+     "nodes": 390881,
+     "empty": 127296,
+     "solutions": 43168,
+     "aborted": false,
+     "items": 117,
+     "options": 129,
+     "entries": 813
+    },
+    "k2_slim": {
+     "nodes": 407709,
+     "empty": 121433,
+     "solutions": 43168,
+     "aborted": false,
+     "items": 98,
+     "options": 129,
+     "entries": 706
+    }
+   },
+   {
+    "seed": 8,
+    "options": 28,
+    "entries": 56,
+    "m": {
+     "grad": {
+      "nodes": 36401,
+      "closings": 36587,
+      "solutions": 14186
+     },
+     "k0_count": 42359169024,
+     "grad_kurz": {
+      "nodes": 36112,
+      "closings": 34667,
+      "solutions": 14186
+     },
+     "laenge": {
+      "nodes": 84713,
+      "closings": 39358,
+      "solutions": 14186
+     },
+     "bruch": {
+      "nodes": 28200,
+      "closings": 85116,
+      "solutions": 14186
+     }
+    },
+    "k1": {
+     "nodes": 257642,
+     "empty": 45490,
+     "solutions": 14186,
+     "aborted": false,
+     "items": 148,
+     "options": 259,
+     "entries": 2491
+    },
+    "k2": {
+     "nodes": 133583,
+     "empty": 38259,
+     "solutions": 14186,
+     "aborted": false,
+     "items": 105,
+     "options": 113,
+     "entries": 650
+    },
+    "k2_item": {
+     "nodes": 170374,
+     "empty": 40269,
+     "solutions": 14186,
+     "aborted": false,
+     "items": 105,
+     "options": 113,
+     "entries": 650
+    },
+    "k2_first": {
+     "nodes": 144570,
+     "empty": 44294,
+     "solutions": 14186,
+     "aborted": false,
+     "items": 105,
+     "options": 113,
+     "entries": 650
+    },
+    "k2_slim": {
+     "nodes": 134517,
+     "empty": 38184,
+     "solutions": 14186,
+     "aborted": false,
+     "items": 90,
+     "options": 113,
+     "entries": 576
+    }
+   },
+   {
+    "seed": 9,
+    "options": 30,
+    "entries": 60,
+    "m": {
+     "grad": {
+      "nodes": 112295,
+      "closings": 143272,
+      "solutions": 52998
+     },
+     "k0_count": 158251180032,
+     "grad_kurz": {
+      "nodes": 133454,
+      "closings": 144590,
+      "solutions": 52998
+     },
+     "laenge": {
+      "nodes": 354755,
+      "closings": 156669,
+      "solutions": 52998
+     },
+     "bruch": {
+      "nodes": 102410,
+      "closings": 317988,
+      "solutions": 52998
+     }
+    },
+    "k1": {
+     "nodes": 897603,
+     "empty": 146315,
+     "solutions": 52998,
+     "aborted": false,
+     "items": 156,
+     "options": 277,
+     "entries": 2779
+    },
+    "k2": {
+     "nodes": 490538,
+     "empty": 152663,
+     "solutions": 52998,
+     "aborted": false,
+     "items": 117,
+     "options": 128,
+     "entries": 783
+    },
+    "k2_item": {
+     "nodes": 689626,
+     "empty": 162958,
+     "solutions": 52998,
+     "aborted": false,
+     "items": 117,
+     "options": 128,
+     "entries": 783
+    },
+    "k2_first": {
+     "nodes": 460932,
+     "empty": 159040,
+     "solutions": 52998,
+     "aborted": false,
+     "items": 117,
+     "options": 128,
+     "entries": 783
+    },
+    "k2_slim": {
+     "nodes": 491287,
+     "empty": 152470,
+     "solutions": 52998,
+     "aborted": false,
+     "items": 98,
+     "options": 128,
+     "entries": 687
+    }
+   },
+   {
+    "seed": 10,
+    "options": 24,
+    "entries": 48,
+    "m": {
+     "grad": {
+      "nodes": 1278,
+      "closings": 1438,
+      "solutions": 605
+     },
+     "k0_count": 1806520320,
+     "grad_kurz": {
+      "nodes": 1806,
+      "closings": 1619,
+      "solutions": 605
+     },
+     "laenge": {
+      "nodes": 3638,
+      "closings": 1562,
+      "solutions": 605
+     },
+     "bruch": {
+      "nodes": 1301,
+      "closings": 3630,
+      "solutions": 605
+     }
+    },
+    "k1": {
+     "nodes": 11294,
+     "empty": 1790,
+     "solutions": 605,
+     "aborted": false,
+     "items": 132,
+     "options": 223,
+     "entries": 1951
+    },
+    "k2": {
+     "nodes": 6014,
+     "empty": 1296,
+     "solutions": 605,
+     "aborted": false,
+     "items": 82,
+     "options": 85,
+     "entries": 402
+    },
+    "k2_item": {
+     "nodes": 8014,
+     "empty": 1435,
+     "solutions": 605,
+     "aborted": false,
+     "items": 82,
+     "options": 85,
+     "entries": 402
+    },
+    "k2_first": {
+     "nodes": 5657,
+     "empty": 1580,
+     "solutions": 605,
+     "aborted": false,
+     "items": 82,
+     "options": 85,
+     "entries": 402
+    },
+    "k2_slim": {
+     "nodes": 6029,
+     "empty": 1298,
+     "solutions": 605,
+     "aborted": false,
+     "items": 74,
+     "options": 85,
+     "entries": 368
+    }
+   }
+  ],
+  "d57r": [
+   {
+    "seed": 1,
+    "options": 31,
+    "entries": 116,
+    "m": {
+     "grad": {
+      "nodes": 1016,
+      "closings": 667,
+      "solutions": 235
+     },
+     "k0_count": 701706240,
+     "grad_kurz": {
+      "nodes": 1331,
+      "closings": 713,
+      "solutions": 235
+     },
+     "laenge": {
+      "nodes": 2663,
+      "closings": 1052,
+      "solutions": 235
+     },
+     "bruch": {
+      "nodes": 992,
+      "closings": 1410,
+      "solutions": 235
+     }
+    },
+    "k1": {
+     "nodes": 6835,
+     "empty": 969,
+     "solutions": 235,
+     "aborted": false,
+     "items": 190,
+     "options": 286,
+     "entries": 3415
+    },
+    "k2": {
+     "nodes": 9790,
+     "empty": 1536,
+     "solutions": 235,
+     "aborted": false,
+     "items": 153,
+     "options": 139,
+     "entries": 1167
+    },
+    "k2_item": {
+     "nodes": 13423,
+     "empty": 1699,
+     "solutions": 235,
+     "aborted": false,
+     "items": 153,
+     "options": 139,
+     "entries": 1167
+    },
+    "k2_first": {
+     "nodes": 9813,
+     "empty": 1612,
+     "solutions": 235,
+     "aborted": false,
+     "items": 153,
+     "options": 139,
+     "entries": 1167
+    },
+    "k2_slim": {
+     "nodes": 9797,
+     "empty": 1535,
+     "solutions": 235,
+     "aborted": false,
+     "items": 132,
+     "options": 139,
+     "entries": 1040
+    }
+   },
+   {
+    "seed": 2,
+    "options": 31,
+    "entries": 115,
+    "m": {
+     "grad": {
+      "nodes": 881,
+      "closings": 574,
+      "solutions": 218
+     },
+     "k0_count": 650944512,
+     "grad_kurz": {
+      "nodes": 897,
+      "closings": 529,
+      "solutions": 218
+     },
+     "laenge": {
+      "nodes": 1820,
+      "closings": 772,
+      "solutions": 218
+     },
+     "bruch": {
+      "nodes": 851,
+      "closings": 1308,
+      "solutions": 218
+     }
+    },
+    "k1": {
+     "nodes": 8572,
+     "empty": 1196,
+     "solutions": 218,
+     "aborted": false,
+     "items": 190,
+     "options": 286,
+     "entries": 3418
+    },
+    "k2": {
+     "nodes": 4439,
+     "empty": 844,
+     "solutions": 218,
+     "aborted": false,
+     "items": 153,
+     "options": 138,
+     "entries": 1159
+    },
+    "k2_item": {
+     "nodes": 6003,
+     "empty": 992,
+     "solutions": 218,
+     "aborted": false,
+     "items": 153,
+     "options": 138,
+     "entries": 1159
+    },
+    "k2_first": {
+     "nodes": 4813,
+     "empty": 992,
+     "solutions": 218,
+     "aborted": false,
+     "items": 153,
+     "options": 138,
+     "entries": 1159
+    },
+    "k2_slim": {
+     "nodes": 4441,
+     "empty": 844,
+     "solutions": 218,
+     "aborted": false,
+     "items": 132,
+     "options": 138,
+     "entries": 1033
+    }
+   },
+   {
+    "seed": 3,
+    "options": 31,
+    "entries": 115,
+    "m": {
+     "grad": {
+      "nodes": 1211,
+      "closings": 834,
+      "solutions": 324
+     },
+     "k0_count": 967458816,
+     "grad_kurz": {
+      "nodes": 1322,
+      "closings": 797,
+      "solutions": 324
+     },
+     "laenge": {
+      "nodes": 2960,
+      "closings": 1116,
+      "solutions": 324
+     },
+     "bruch": {
+      "nodes": 1135,
+      "closings": 1944,
+      "solutions": 324
+     }
+    },
+    "k1": {
+     "nodes": 8215,
+     "empty": 1106,
+     "solutions": 324,
+     "aborted": false,
+     "items": 190,
+     "options": 286,
+     "entries": 3430
+    },
+    "k2": {
+     "nodes": 9727,
+     "empty": 1514,
+     "solutions": 324,
+     "aborted": false,
+     "items": 153,
+     "options": 137,
+     "entries": 1155
+    },
+    "k2_item": {
+     "nodes": 11873,
+     "empty": 1876,
+     "solutions": 324,
+     "aborted": false,
+     "items": 153,
+     "options": 137,
+     "entries": 1155
+    },
+    "k2_first": {
+     "nodes": 10475,
+     "empty": 1777,
+     "solutions": 324,
+     "aborted": false,
+     "items": 153,
+     "options": 137,
+     "entries": 1155
+    },
+    "k2_slim": {
+     "nodes": 9765,
+     "empty": 1516,
+     "solutions": 324,
+     "aborted": false,
+     "items": 132,
+     "options": 137,
+     "entries": 1028
+    }
+   },
+   {
+    "seed": 4,
+    "options": 28,
+    "entries": 102,
+    "m": {
+     "grad": {
+      "nodes": 148,
+      "closings": 78,
+      "solutions": 32
+     },
+     "k0_count": 95551488,
+     "grad_kurz": {
+      "nodes": 151,
+      "closings": 83,
+      "solutions": 32
+     },
+     "laenge": {
+      "nodes": 309,
+      "closings": 115,
+      "solutions": 32
+     },
+     "bruch": {
+      "nodes": 158,
+      "closings": 192,
+      "solutions": 32
+     }
+    },
+    "k1": {
+     "nodes": 1602,
+     "empty": 148,
+     "solutions": 32,
+     "aborted": false,
+     "items": 178,
+     "options": 259,
+     "entries": 2941
+    },
+    "k2": {
+     "nodes": 942,
+     "empty": 166,
+     "solutions": 32,
+     "aborted": false,
+     "items": 136,
+     "options": 115,
+     "entries": 907
+    },
+    "k2_item": {
+     "nodes": 1068,
+     "empty": 195,
+     "solutions": 32,
+     "aborted": false,
+     "items": 136,
+     "options": 115,
+     "entries": 907
+    },
+    "k2_first": {
+     "nodes": 1636,
+     "empty": 260,
+     "solutions": 32,
+     "aborted": false,
+     "items": 136,
+     "options": 115,
+     "entries": 907
+    },
+    "k2_slim": {
+     "nodes": 945,
+     "empty": 166,
+     "solutions": 32,
+     "aborted": false,
+     "items": 120,
+     "options": 115,
+     "entries": 809
+    }
+   },
+   {
+    "seed": 5,
+    "options": 35,
+    "entries": 130,
+    "m": {
+     "grad": {
+      "nodes": 6936,
+      "closings": 5070,
+      "solutions": 1980
+     },
+     "k0_count": 5912248320,
+     "grad_kurz": {
+      "nodes": 10986,
+      "closings": 5931,
+      "solutions": 1980
+     },
+     "laenge": {
+      "nodes": 20734,
+      "closings": 8460,
+      "solutions": 1980
+     },
+     "bruch": {
+      "nodes": 6726,
+      "closings": 11880,
+      "solutions": 1980
+     }
+    },
+    "k1": {
+     "nodes": 39511,
+     "empty": 6004,
+     "solutions": 1980,
+     "aborted": false,
+     "items": 206,
+     "options": 322,
+     "entries": 4117
+    },
+    "k2": {
+     "nodes": 62349,
+     "empty": 10207,
+     "solutions": 1980,
+     "aborted": false,
+     "items": 177,
+     "options": 172,
+     "entries": 1667
+    },
+    "k2_item": {
+     "nodes": 92255,
+     "empty": 12684,
+     "solutions": 1980,
+     "aborted": false,
+     "items": 177,
+     "options": 172,
+     "entries": 1667
+    },
+    "k2_first": {
+     "nodes": 61857,
+     "empty": 11290,
+     "solutions": 1980,
+     "aborted": false,
+     "items": 177,
+     "options": 172,
+     "entries": 1667
+    },
+    "k2_slim": {
+     "nodes": 62390,
+     "empty": 10211,
+     "solutions": 1980,
+     "aborted": false,
+     "items": 148,
+     "options": 172,
+     "entries": 1445
+    }
+   },
+   {
+    "seed": 6,
+    "options": 28,
+    "entries": 105,
+    "m": {
+     "grad": {
+      "nodes": 156,
+      "closings": 82,
+      "solutions": 26
+     },
+     "k0_count": 77635584,
+     "grad_kurz": {
+      "nodes": 191,
+      "closings": 80,
+      "solutions": 26
+     },
+     "laenge": {
+      "nodes": 279,
+      "closings": 105,
+      "solutions": 26
+     },
+     "bruch": {
+      "nodes": 136,
+      "closings": 156,
+      "solutions": 26
+     }
+    },
+    "k1": {
+     "nodes": 933,
+     "empty": 115,
+     "solutions": 26,
+     "aborted": false,
+     "items": 178,
+     "options": 259,
+     "entries": 2932
+    },
+    "k2": {
+     "nodes": 902,
+     "empty": 162,
+     "solutions": 26,
+     "aborted": false,
+     "items": 135,
+     "options": 116,
+     "entries": 888
+    },
+    "k2_item": {
+     "nodes": 1139,
+     "empty": 186,
+     "solutions": 26,
+     "aborted": false,
+     "items": 135,
+     "options": 116,
+     "entries": 888
+    },
+    "k2_first": {
+     "nodes": 1798,
+     "empty": 263,
+     "solutions": 26,
+     "aborted": false,
+     "items": 135,
+     "options": 116,
+     "entries": 888
+    },
+    "k2_slim": {
+     "nodes": 902,
+     "empty": 162,
+     "solutions": 26,
+     "aborted": false,
+     "items": 120,
+     "options": 116,
+     "entries": 805
+    }
+   },
+   {
+    "seed": 7,
+    "options": 33,
+    "entries": 124,
+    "m": {
+     "grad": {
+      "nodes": 1786,
+      "closings": 1260,
+      "solutions": 486
+     },
+     "k0_count": 1451188224,
+     "grad_kurz": {
+      "nodes": 2523,
+      "closings": 1356,
+      "solutions": 486
+     },
+     "laenge": {
+      "nodes": 4935,
+      "closings": 2018,
+      "solutions": 486
+     },
+     "bruch": {
+      "nodes": 1696,
+      "closings": 2916,
+      "solutions": 486
+     }
+    },
+    "k1": {
+     "nodes": 10372,
+     "empty": 1489,
+     "solutions": 486,
+     "aborted": false,
+     "items": 198,
+     "options": 304,
+     "entries": 3787
+    },
+    "k2": {
+     "nodes": 12786,
+     "empty": 2342,
+     "solutions": 486,
+     "aborted": false,
+     "items": 165,
+     "options": 156,
+     "entries": 1443
+    },
+    "k2_item": {
+     "nodes": 17360,
+     "empty": 2830,
+     "solutions": 486,
+     "aborted": false,
+     "items": 165,
+     "options": 156,
+     "entries": 1443
+    },
+    "k2_first": {
+     "nodes": 11834,
+     "empty": 2320,
+     "solutions": 486,
+     "aborted": false,
+     "items": 165,
+     "options": 156,
+     "entries": 1443
+    },
+    "k2_slim": {
+     "nodes": 12812,
+     "empty": 2344,
+     "solutions": 486,
+     "aborted": false,
+     "items": 140,
+     "options": 156,
+     "entries": 1263
+    }
+   },
+   {
+    "seed": 8,
+    "options": 32,
+    "entries": 120,
+    "m": {
+     "grad": {
+      "nodes": 1675,
+      "closings": 1160,
+      "solutions": 401
+     },
+     "k0_count": 1197379584,
+     "grad_kurz": {
+      "nodes": 2094,
+      "closings": 1217,
+      "solutions": 401
+     },
+     "laenge": {
+      "nodes": 4766,
+      "closings": 1796,
+      "solutions": 401
+     },
+     "bruch": {
+      "nodes": 1627,
+      "closings": 2406,
+      "solutions": 401
+     }
+    },
+    "k1": {
+     "nodes": 12582,
+     "empty": 1651,
+     "solutions": 401,
+     "aborted": false,
+     "items": 194,
+     "options": 295,
+     "entries": 3595
+    },
+    "k2": {
+     "nodes": 11997,
+     "empty": 2038,
+     "solutions": 401,
+     "aborted": false,
+     "items": 159,
+     "options": 151,
+     "entries": 1374
+    },
+    "k2_item": {
+     "nodes": 16162,
+     "empty": 2343,
+     "solutions": 401,
+     "aborted": false,
+     "items": 159,
+     "options": 151,
+     "entries": 1374
+    },
+    "k2_first": {
+     "nodes": 11596,
+     "empty": 2190,
+     "solutions": 401,
+     "aborted": false,
+     "items": 159,
+     "options": 151,
+     "entries": 1374
+    },
+    "k2_slim": {
+     "nodes": 11959,
+     "empty": 2041,
+     "solutions": 401,
+     "aborted": false,
+     "items": 136,
+     "options": 151,
+     "entries": 1207
+    }
+   },
+   {
+    "seed": 9,
+    "options": 33,
+    "entries": 122,
+    "m": {
+     "grad": {
+      "nodes": 2756,
+      "closings": 1956,
+      "solutions": 699
+     },
+     "k0_count": 2087202816,
+     "grad_kurz": {
+      "nodes": 4016,
+      "closings": 2224,
+      "solutions": 699
+     },
+     "laenge": {
+      "nodes": 7510,
+      "closings": 3005,
+      "solutions": 699
+     },
+     "bruch": {
+      "nodes": 2743,
+      "closings": 4194,
+      "solutions": 699
+     }
+    },
+    "k1": {
+     "nodes": 32691,
+     "empty": 3483,
+     "solutions": 699,
+     "aborted": false,
+     "items": 198,
+     "options": 304,
+     "entries": 3757
+    },
+    "k2": {
+     "nodes": 19817,
+     "empty": 3648,
+     "solutions": 699,
+     "aborted": false,
+     "items": 165,
+     "options": 154,
+     "entries": 1372
+    },
+    "k2_item": {
+     "nodes": 30170,
+     "empty": 4713,
+     "solutions": 699,
+     "aborted": false,
+     "items": 165,
+     "options": 154,
+     "entries": 1372
+    },
+    "k2_first": {
+     "nodes": 21968,
+     "empty": 4239,
+     "solutions": 699,
+     "aborted": false,
+     "items": 165,
+     "options": 154,
+     "entries": 1372
+    },
+    "k2_slim": {
+     "nodes": 19855,
+     "empty": 3654,
+     "solutions": 699,
+     "aborted": false,
+     "items": 140,
+     "options": 154,
+     "entries": 1209
+    }
+   },
+   {
+    "seed": 10,
+    "options": 31,
+    "entries": 115,
+    "m": {
+     "grad": {
+      "nodes": 1111,
+      "closings": 680,
+      "solutions": 216
+     },
+     "k0_count": 644972544,
+     "grad_kurz": {
+      "nodes": 1479,
+      "closings": 712,
+      "solutions": 216
+     },
+     "laenge": {
+      "nodes": 2530,
+      "closings": 905,
+      "solutions": 216
+     },
+     "bruch": {
+      "nodes": 1025,
+      "closings": 1296,
+      "solutions": 216
+     }
+    },
+    "k1": {
+     "nodes": 7881,
+     "empty": 951,
+     "solutions": 216,
+     "aborted": false,
+     "items": 190,
+     "options": 286,
+     "entries": 3406
+    },
+    "k2": {
+     "nodes": 5456,
+     "empty": 1227,
+     "solutions": 216,
+     "aborted": false,
+     "items": 153,
+     "options": 140,
+     "entries": 1189
+    },
+    "k2_item": {
+     "nodes": 7762,
+     "empty": 1323,
+     "solutions": 216,
+     "aborted": false,
+     "items": 153,
+     "options": 140,
+     "entries": 1189
+    },
+    "k2_first": {
+     "nodes": 5459,
+     "empty": 1266,
+     "solutions": 216,
+     "aborted": false,
+     "items": 153,
+     "options": 140,
+     "entries": 1189
+    },
+    "k2_slim": {
+     "nodes": 5456,
+     "empty": 1227,
+     "solutions": 216,
+     "aborted": false,
+     "items": 132,
+     "options": 140,
+     "entries": 1060
+    }
+   }
+  ],
+  "d67r": [
+   {
+    "seed": 1,
+    "options": 38,
+    "entries": 141,
+    "m": {
+     "grad": {
+      "nodes": 22763,
+      "closings": 6781,
+      "solutions": 4878
+     },
+     "k0_count": 2359632052224,
+     "grad_kurz": {
+      "nodes": 29790,
+      "closings": 7019,
+      "solutions": 4878
+     },
+     "laenge": {
+      "nodes": 61016,
+      "closings": 18371,
+      "solutions": 4878
+     },
+     "bruch": {
+      "nodes": 17885,
+      "closings": 14634,
+      "solutions": 4878
+     }
+    },
+    "k1": {
+     "nodes": 246565,
+     "empty": 20859,
+     "solutions": 4878,
+     "aborted": false,
+     "items": 227,
+     "options": 349,
+     "entries": 4444
+    },
+    "k2": {
+     "nodes": 202661,
+     "empty": 20918,
+     "solutions": 4878,
+     "aborted": false,
+     "items": 194,
+     "options": 181,
+     "entries": 1711
+    },
+    "k2_item": {
+     "nodes": 240390,
+     "empty": 23555,
+     "solutions": 4878,
+     "aborted": false,
+     "items": 194,
+     "options": 181,
+     "entries": 1711
+    },
+    "k2_first": {
+     "nodes": 296632,
+     "empty": 31633,
+     "solutions": 4878,
+     "aborted": false,
+     "items": 194,
+     "options": 181,
+     "entries": 1711
+    },
+    "k2_slim": {
+     "nodes": 203664,
+     "empty": 21054,
+     "solutions": 4878,
+     "aborted": false,
+     "items": 163,
+     "options": 181,
+     "entries": 1492
+    }
+   },
+   {
+    "seed": 2,
+    "options": 37,
+    "entries": 138,
+    "m": {
+     "grad": {
+      "nodes": 7087,
+      "closings": 2498,
+      "solutions": 1607
+     },
+     "k0_count": 777353158656,
+     "grad_kurz": {
+      "nodes": 8769,
+      "closings": 2594,
+      "solutions": 1607
+     },
+     "laenge": {
+      "nodes": 26245,
+      "closings": 7406,
+      "solutions": 1607
+     },
+     "bruch": {
+      "nodes": 6287,
+      "closings": 4821,
+      "solutions": 1607
+     }
+    },
+    "k1": {
+     "nodes": 190974,
+     "empty": 12224,
+     "solutions": 1607,
+     "aborted": false,
+     "items": 223,
+     "options": 340,
+     "entries": 4273
+    },
+    "k2": {
+     "nodes": 57953,
+     "empty": 6704,
+     "solutions": 1607,
+     "aborted": false,
+     "items": 188,
+     "options": 178,
+     "entries": 1707
+    },
+    "k2_item": {
+     "nodes": 64205,
+     "empty": 7300,
+     "solutions": 1607,
+     "aborted": false,
+     "items": 188,
+     "options": 178,
+     "entries": 1707
+    },
+    "k2_first": {
+     "nodes": 61808,
+     "empty": 7378,
+     "solutions": 1607,
+     "aborted": false,
+     "items": 188,
+     "options": 178,
+     "entries": 1707
+    },
+    "k2_slim": {
+     "nodes": 58619,
+     "empty": 6784,
+     "solutions": 1607,
+     "aborted": false,
+     "items": 159,
+     "options": 178,
+     "entries": 1483
+    }
+   },
+   {
+    "seed": 3,
+    "options": 40,
+    "entries": 148,
+    "m": {
+     "grad": {
+      "nodes": 60052,
+      "closings": 20837,
+      "solutions": 14952
+     },
+     "k0_count": 7232722108416,
+     "grad_kurz": {
+      "nodes": 72370,
+      "closings": 20137,
+      "solutions": 14952
+     },
+     "laenge": {
+      "nodes": 182773,
+      "closings": 57222,
+      "solutions": 14952
+     },
+     "bruch": {
+      "nodes": 49380,
+      "closings": 44856,
+      "solutions": 14952
+     }
+    },
+    "k1": {
+     "nodes": 760676,
+     "empty": 61701,
+     "solutions": 14952,
+     "aborted": false,
+     "items": 235,
+     "options": 367,
+     "entries": 4807
+    },
+    "k2": {
+     "nodes": 590060,
+     "empty": 56029,
+     "solutions": 14952,
+     "aborted": false,
+     "items": 206,
+     "options": 199,
+     "entries": 2007
+    },
+    "k2_item": {
+     "nodes": 648458,
+     "empty": 59451,
+     "solutions": 14952,
+     "aborted": false,
+     "items": 206,
+     "options": 199,
+     "entries": 2007
+    },
+    "k2_first": {
+     "nodes": 713519,
+     "empty": 74414,
+     "solutions": 14952,
+     "aborted": false,
+     "items": 206,
+     "options": 199,
+     "entries": 2007
+    },
+    "k2_slim": {
+     "nodes": 591169,
+     "empty": 56161,
+     "solutions": 14952,
+     "aborted": false,
+     "items": 171,
+     "options": 199,
+     "entries": 1727
+    }
+   },
+   {
+    "seed": 4,
+    "options": 34,
+    "entries": 126,
+    "m": {
+     "grad": {
+      "nodes": 3911,
+      "closings": 1261,
+      "solutions": 849
+     },
+     "k0_count": 410686267392,
+     "grad_kurz": {
+      "nodes": 5270,
+      "closings": 1334,
+      "solutions": 849
+     },
+     "laenge": {
+      "nodes": 14643,
+      "closings": 4060,
+      "solutions": 849
+     },
+     "bruch": {
+      "nodes": 3823,
+      "closings": 2547,
+      "solutions": 849
+     }
+    },
+    "k1": {
+     "nodes": 95413,
+     "empty": 6128,
+     "solutions": 849,
+     "aborted": false,
+     "items": 211,
+     "options": 313,
+     "entries": 3733
+    },
+    "k2": {
+     "nodes": 28629,
+     "empty": 2975,
+     "solutions": 849,
+     "aborted": false,
+     "items": 170,
+     "options": 148,
+     "entries": 1225
+    },
+    "k2_item": {
+     "nodes": 37181,
+     "empty": 3542,
+     "solutions": 849,
+     "aborted": false,
+     "items": 170,
+     "options": 148,
+     "entries": 1225
+    },
+    "k2_first": {
+     "nodes": 31449,
+     "empty": 3448,
+     "solutions": 849,
+     "aborted": false,
+     "items": 170,
+     "options": 148,
+     "entries": 1225
+    },
+    "k2_slim": {
+     "nodes": 28639,
+     "empty": 2969,
+     "solutions": 849,
+     "aborted": false,
+     "items": 147,
+     "options": 148,
+     "entries": 1096
+    }
+   },
+   {
+    "seed": 5,
+    "options": 35,
+    "entries": 128,
+    "m": {
+     "grad": {
+      "nodes": 5773,
+      "closings": 1834,
+      "solutions": 1116
+     },
+     "k0_count": 539842019328,
+     "grad_kurz": {
+      "nodes": 7614,
+      "closings": 1744,
+      "solutions": 1116
+     },
+     "laenge": {
+      "nodes": 15684,
+      "closings": 4687,
+      "solutions": 1116
+     },
+     "bruch": {
+      "nodes": 5242,
+      "closings": 3348,
+      "solutions": 1116
+     }
+    },
+    "k1": {
+     "nodes": 76345,
+     "empty": 6147,
+     "solutions": 1116,
+     "aborted": false,
+     "items": 215,
+     "options": 322,
+     "entries": 3907
+    },
+    "k2": {
+     "nodes": 33199,
+     "empty": 4375,
+     "solutions": 1116,
+     "aborted": false,
+     "items": 176,
+     "options": 157,
+     "entries": 1369
+    },
+    "k2_item": {
+     "nodes": 38979,
+     "empty": 4872,
+     "solutions": 1116,
+     "aborted": false,
+     "items": 176,
+     "options": 157,
+     "entries": 1369
+    },
+    "k2_first": {
+     "nodes": 39395,
+     "empty": 5423,
+     "solutions": 1116,
+     "aborted": false,
+     "items": 176,
+     "options": 157,
+     "entries": 1369
+    },
+    "k2_slim": {
+     "nodes": 33238,
+     "empty": 4383,
+     "solutions": 1116,
+     "aborted": false,
+     "items": 151,
+     "options": 157,
+     "entries": 1210
+    }
+   },
+   {
+    "seed": 6,
+    "options": 40,
+    "entries": 148,
+    "m": {
+     "grad": {
+      "nodes": 56818,
+      "closings": 18057,
+      "solutions": 12444
+     },
+     "k0_count": 6019528753152,
+     "grad_kurz": {
+      "nodes": 68590,
+      "closings": 17955,
+      "solutions": 12444
+     },
+     "laenge": {
+      "nodes": 139324,
+      "closings": 38953,
+      "solutions": 12444
+     },
+     "bruch": {
+      "nodes": 51456,
+      "closings": 37332,
+      "solutions": 12444
+     }
+    },
+    "k1": {
+     "nodes": 770964,
+     "empty": 55410,
+     "solutions": 12444,
+     "aborted": false,
+     "items": 235,
+     "options": 367,
+     "entries": 4807
+    },
+    "k2": {
+     "nodes": 674511,
+     "empty": 56795,
+     "solutions": 12444,
+     "aborted": false,
+     "items": 206,
+     "options": 199,
+     "entries": 2007
+    },
+    "k2_item": {
+     "nodes": 708414,
+     "empty": 56532,
+     "solutions": 12444,
+     "aborted": false,
+     "items": 206,
+     "options": 199,
+     "entries": 2007
+    },
+    "k2_first": {
+     "nodes": 930936,
+     "empty": 91845,
+     "solutions": 12444,
+     "aborted": false,
+     "items": 206,
+     "options": 199,
+     "entries": 2007
+    },
+    "k2_slim": {
+     "nodes": 678105,
+     "empty": 57370,
+     "solutions": 12444,
+     "aborted": false,
+     "items": 171,
+     "options": 199,
+     "entries": 1727
+    }
+   },
+   {
+    "seed": 7,
+    "options": 39,
+    "entries": 144,
+    "m": {
+     "grad": {
+      "nodes": 41619,
+      "closings": 12337,
+      "solutions": 8646
+     },
+     "k0_count": 4182324461568,
+     "grad_kurz": {
+      "nodes": 52149,
+      "closings": 12104,
+      "solutions": 8646
+     },
+     "laenge": {
+      "nodes": 102105,
+      "closings": 30907,
+      "solutions": 8646
+     },
+     "bruch": {
+      "nodes": 39756,
+      "closings": 25938,
+      "solutions": 8646
+     }
+    },
+    "k1": {
+     "nodes": 554938,
+     "empty": 29483,
+     "solutions": 8646,
+     "aborted": false,
+     "items": 231,
+     "options": 358,
+     "entries": 4627
+    },
+    "k2": {
+     "nodes": 379262,
+     "empty": 35908,
+     "solutions": 8646,
+     "aborted": false,
+     "items": 200,
+     "options": 191,
+     "entries": 1893
+    },
+    "k2_item": {
+     "nodes": 409899,
+     "empty": 37347,
+     "solutions": 8646,
+     "aborted": false,
+     "items": 200,
+     "options": 191,
+     "entries": 1893
+    },
+    "k2_first": {
+     "nodes": 660035,
+     "empty": 60467,
+     "solutions": 8646,
+     "aborted": false,
+     "items": 200,
+     "options": 191,
+     "entries": 1893
+    },
+    "k2_slim": {
+     "nodes": 381504,
+     "empty": 36236,
+     "solutions": 8646,
+     "aborted": false,
+     "items": 167,
+     "options": 191,
+     "entries": 1632
+    }
+   },
+   {
+    "seed": 8,
+    "options": 39,
+    "entries": 144,
+    "m": {
+     "grad": {
+      "nodes": 36901,
+      "closings": 11184,
+      "solutions": 7641
+     },
+     "k0_count": 3696176406528,
+     "grad_kurz": {
+      "nodes": 44467,
+      "closings": 11118,
+      "solutions": 7641
+     },
+     "laenge": {
+      "nodes": 81434,
+      "closings": 24652,
+      "solutions": 7641
+     },
+     "bruch": {
+      "nodes": 32305,
+      "closings": 22923,
+      "solutions": 7641
+     }
+    },
+    "k1": {
+     "nodes": 436308,
+     "empty": 28716,
+     "solutions": 7641,
+     "aborted": false,
+     "items": 231,
+     "options": 358,
+     "entries": 4627
+    },
+    "k2": {
+     "nodes": 260648,
+     "empty": 24904,
+     "solutions": 7641,
+     "aborted": false,
+     "items": 200,
+     "options": 193,
+     "entries": 1939
+    },
+    "k2_item": {
+     "nodes": 280235,
+     "empty": 26659,
+     "solutions": 7641,
+     "aborted": false,
+     "items": 200,
+     "options": 193,
+     "entries": 1939
+    },
+    "k2_first": {
+     "nodes": 351504,
+     "empty": 37061,
+     "solutions": 7641,
+     "aborted": false,
+     "items": 200,
+     "options": 193,
+     "entries": 1939
+    },
+    "k2_slim": {
+     "nodes": 262343,
+     "empty": 25063,
+     "solutions": 7641,
+     "aborted": false,
+     "items": 167,
+     "options": 193,
+     "entries": 1665
+    }
+   },
+   {
+    "seed": 9,
+    "options": 34,
+    "entries": 126,
+    "m": {
+     "grad": {
+      "nodes": 5632,
+      "closings": 1910,
+      "solutions": 1230
+     },
+     "k0_count": 594987171840,
+     "grad_kurz": {
+      "nodes": 6583,
+      "closings": 1844,
+      "solutions": 1230
+     },
+     "laenge": {
+      "nodes": 14773,
+      "closings": 4294,
+      "solutions": 1230
+     },
+     "bruch": {
+      "nodes": 5055,
+      "closings": 3690,
+      "solutions": 1230
+     }
+    },
+    "k1": {
+     "nodes": 94441,
+     "empty": 6798,
+     "solutions": 1230,
+     "aborted": false,
+     "items": 211,
+     "options": 313,
+     "entries": 3745
+    },
+    "k2": {
+     "nodes": 51547,
+     "empty": 5078,
+     "solutions": 1230,
+     "aborted": false,
+     "items": 170,
+     "options": 155,
+     "entries": 1384
+    },
+    "k2_item": {
+     "nodes": 52624,
+     "empty": 5200,
+     "solutions": 1230,
+     "aborted": false,
+     "items": 170,
+     "options": 155,
+     "entries": 1384
+    },
+    "k2_first": {
+     "nodes": 61270,
+     "empty": 6808,
+     "solutions": 1230,
+     "aborted": false,
+     "items": 170,
+     "options": 155,
+     "entries": 1384
+    },
+    "k2_slim": {
+     "nodes": 51568,
+     "empty": 5097,
+     "solutions": 1230,
+     "aborted": false,
+     "items": 147,
+     "options": 155,
+     "entries": 1215
+    }
+   },
+   {
+    "seed": 10,
+    "options": 37,
+    "entries": 137,
+    "m": {
+     "grad": {
+      "nodes": 15511,
+      "closings": 4771,
+      "solutions": 3435
+     },
+     "k0_count": 1661610516480,
+     "grad_kurz": {
+      "nodes": 19763,
+      "closings": 4551,
+      "solutions": 3435
+     },
+     "laenge": {
+      "nodes": 38220,
+      "closings": 11490,
+      "solutions": 3435
+     },
+     "bruch": {
+      "nodes": 14594,
+      "closings": 10305,
+      "solutions": 3435
+     }
+    },
+    "k1": {
+     "nodes": 270390,
+     "empty": 14684,
+     "solutions": 3435,
+     "aborted": false,
+     "items": 223,
+     "options": 340,
+     "entries": 4264
+    },
+    "k2": {
+     "nodes": 150352,
+     "empty": 15869,
+     "solutions": 3435,
+     "aborted": false,
+     "items": 188,
+     "options": 174,
+     "entries": 1616
+    },
+    "k2_item": {
+     "nodes": 177490,
+     "empty": 18210,
+     "solutions": 3435,
+     "aborted": false,
+     "items": 188,
+     "options": 174,
+     "entries": 1616
+    },
+    "k2_first": {
+     "nodes": 168066,
+     "empty": 19929,
+     "solutions": 3435,
+     "aborted": false,
+     "items": 188,
+     "options": 174,
+     "entries": 1616
+    },
+    "k2_slim": {
+     "nodes": 150982,
+     "empty": 16055,
+     "solutions": 3435,
+     "aborted": false,
+     "items": 159,
+     "options": 174,
+     "entries": 1412
+    }
+   }
+  ]
+ },
+ "abstimmung": {
+  "mediane": {
+   "item, vorwärts": {
+    "d44": 1.302118,
+    "d45": 1.722782,
+    "d55i": 2.382431,
+    "d55g": 2.011691,
+    "d57": 1.978528,
+    "d57r": 5.939948,
+    "d67r": 8.074862
+   },
+   "item, rückwärts": {
+    "d44": 1.295452,
+    "d45": 1.633103,
+    "d55i": 2.336609,
+    "d55g": 2.010612,
+    "d57": 1.956332,
+    "d57r": 5.844068,
+    "d67r": 10.067816
+   },
+   "kopie, vorwärts": {
+    "d44": 1.267742,
+    "d45": 1.619429,
+    "d55i": 2.173022,
+    "d55g": 1.867335,
+    "d57": 1.696924,
+    "d57r": 4.299276,
+    "d67r": 6.808162
+   },
+   "kopie, rückwärts": {
+    "d44": 1.263768,
+    "d45": 1.541189,
+    "d55i": 2.16672,
+    "d55g": 1.916856,
+    "d57": 1.69251,
+    "d57r": 4.14266,
+    "d67r": 8.39046
+   },
+   "tage-item, vorwärts": {
+    "d44": 1.353333,
+    "d45": 2.176211,
+    "d55i": 2.993406,
+    "d55g": 1.980361,
+    "d57": 2.088262,
+    "d57r": 5.153678,
+    "d67r": 10.771909
+   },
+   "tage-item, rückwärts": {
+    "d44": 1.36,
+    "d45": 2.065714,
+    "d55i": 2.847202,
+    "d55g": 1.975252,
+    "d57": 2.025159,
+    "d57r": 4.735703,
+    "d67r": 12.943982
+   },
+   "tage-kopie, vorwärts": {
+    "d44": 1.258751,
+    "d45": 1.690217,
+    "d55i": 2.29595,
+    "d55g": 1.940626,
+    "d57": 1.728121,
+    "d57r": 4.124416,
+    "d67r": 7.453127
+   },
+   "tage-kopie, rückwärts": {
+    "d44": 1.263768,
+    "d45": 1.648742,
+    "d55i": 2.249305,
+    "d55g": 1.933266,
+    "d57": 1.705443,
+    "d57r": 3.832392,
+    "d67r": 8.800134
+   },
+   "kopie-rueck, vorwärts": {
+    "d44": 1.263768,
+    "d45": 2.289328,
+    "d55i": 2.897761,
+    "d55g": 1.916856,
+    "d57": 2.8303,
+    "d57r": 8.513417,
+    "d67r": 9.960625
+   },
+   "kopie-rueck, rückwärts": {
+    "d44": 1.267742,
+    "d45": 2.178913,
+    "d55i": 2.852031,
+    "d55g": 1.867335,
+    "d57": 2.638455,
+    "d57r": 7.712009,
+    "d67r": 11.899428
+   }
+  },
+  "geometrisches_mittel": {
+   "item, vorwärts": 2.690404,
+   "item, rückwärts": 2.734767,
+   "kopie, vorwärts": 2.36496,
+   "kopie, rückwärts": 2.412691,
+   "tage-item, vorwärts": 2.966988,
+   "tage-item, rückwärts": 2.953697,
+   "tage-kopie, vorwärts": 2.432253,
+   "tage-kopie, rückwärts": 2.444199,
+   "kopie-rueck, vorwärts": 3.25328,
+   "kopie-rueck, rückwärts": 3.216506
+  }
+ },
+ "gegenprobe": {
+  "aufgaben": 3000,
+  "k2_weniger_zweige": 191,
+  "k2_weniger_knoten": 54,
+  "groesster_abstand": {
+   "seed": 468,
+   "branches": 794,
+   "nodes": 464,
+   "k2_nodes": 643,
+   "k2_real": 453,
+   "options": 10,
+   "solutions": 360
+  }
+ }
+}
