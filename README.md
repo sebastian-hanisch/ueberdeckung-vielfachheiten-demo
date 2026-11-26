@@ -1,7 +1,6 @@
 # Vielfachheiten (Algorithmus M): wenn „genau einmal“ nicht reicht – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-ueberdeckung-vielfachheiten-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-ueberdeckung-vielfachheiten-demo.streamlit.app/)**
 
 Konzept-Demo der Reihe „Exakte Überdeckung und Dancing Links“ für die Website „Sebastian Hanisch – Operations Research und Machine Learning“. Sie baut auf dem Modellieren mit Items und Optionen auf ([ueberdeckung-modellieren-demo](https://github.com/sebastian-hanisch/ueberdeckung-modellieren-demo)) und hebt dort eine Annahme auf: **jedes primäre Item wird genau einmal gedeckt.** Hier bekommt jedes primäre Item ein **Intervall** [u..v]. Farben ([ueberdeckung-farben-demo](https://github.com/sebastian-hanisch/ueberdeckung-farben-demo)) werden dafür nicht gebraucht. Die Suche selbst (Algorithmus X) erklärt [algorithmus-x-demo](https://github.com/sebastian-hanisch/algorithmus-x-demo).
 
